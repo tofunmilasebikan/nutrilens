@@ -1,0 +1,783 @@
+{
+  "country": "Ghana",
+  "isoCode": "GH",
+  "cuisineRegion": "West Africa",
+  "dishes": [
+    {
+      "id": "gh_jollof",
+      "name": "Ghana Jollof",
+      "aliases": [
+        "Ghanaian Jollof Rice"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "tomato stew",
+        "pepper",
+        "onion",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 640,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 88,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "ghana jollof",
+        "orange rice",
+        "tomato rice",
+        "party jollof"
+      ],
+      "notes": "Distinct from Nigerian style; often milder and aromatic."
+    },
+    {
+      "id": "gh_banku",
+      "name": "Banku",
+      "aliases": [
+        "Fermented Corn and Cassava Dough"
+      ],
+      "category": "starch",
+      "commonIngredients": [
+        "fermented corn",
+        "cassava dough",
+        "water"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 82,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "banku",
+        "fermented dough ball",
+        "white swallow"
+      ],
+      "notes": "Served with soup or pepper; add accompaniment calories."
+    },
+    {
+      "id": "gh_fufu",
+      "name": "Fufu",
+      "aliases": [
+        "Ghanaian Fufu",
+        "Cassava Plantain Fufu"
+      ],
+      "category": "starch",
+      "commonIngredients": [
+        "cassava",
+        "plantain",
+        "water"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 90,
+      "estimatedFatGrams": 1,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "fufu",
+        "white swallow mound",
+        "pounded fufu"
+      ],
+      "notes": "Pounded starch; portion with soup varies."
+    },
+    {
+      "id": "gh_waakye",
+      "name": "Waakye",
+      "aliases": [
+        "Rice and Beans"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "black-eyed peas",
+        "sorghum leaves",
+        "spices"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 82,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "waakye",
+        "red rice beans",
+        "leaf-colored rice"
+      ],
+      "notes": "Often served with stew, spaghetti, and gari on side."
+    },
+    {
+      "id": "gh_kelewele",
+      "name": "Kelewele",
+      "aliases": [
+        "Spiced Fried Plantain"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "ripe plantain",
+        "ginger",
+        "pepper",
+        "oil"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 2,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "kelewele",
+        "spicy plantain",
+        "fried plantain cubes"
+      ],
+      "notes": "Street snack; oil absorption varies."
+    },
+    {
+      "id": "gh_red_red",
+      "name": "Red Red",
+      "aliases": [
+        "Black-Eyed Peas and Plantain"
+      ],
+      "category": "legume dish",
+      "commonIngredients": [
+        "black-eyed peas",
+        "palm oil",
+        "plantain",
+        "onion"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 68,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "red red",
+        "beans and plantain",
+        "gobe style"
+      ],
+      "notes": "Popular affordable meal; palm oil adds fat."
+    },
+    {
+      "id": "gh_jollof_fish",
+      "name": "Jollof with Fried Fish",
+      "aliases": [
+        "Jollof and Fish Plate"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "jollof rice",
+        "fried tilapia",
+        "shito"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 720,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 78,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "jollof fish plate",
+        "rice and fried fish",
+        "party plate"
+      ],
+      "notes": "Event plate; fish size drives calories."
+    },
+    {
+      "id": "gh_kenkey",
+      "name": "Kenkey",
+      "aliases": [
+        "Fermented Corn Dumplings"
+      ],
+      "category": "starch",
+      "commonIngredients": [
+        "fermented corn dough",
+        "corn husks"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 74,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "kenkey",
+        "steamed corn balls",
+        "ga kenkey"
+      ],
+      "notes": "Served with fried fish or pepper; add sides separately."
+    },
+    {
+      "id": "gh_omutuo",
+      "name": "Omutuo",
+      "aliases": [
+        "Rice Balls"
+      ],
+      "category": "starch",
+      "commonIngredients": [
+        "soft rice",
+        "water"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 70,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "omutuo",
+        "rice balls",
+        "soft rice mound"
+      ],
+      "notes": "Northern Ghana staple; eaten with soup."
+    },
+    {
+      "id": "gh_groundnut_soup",
+      "name": "Groundnut Soup",
+      "aliases": [
+        "Peanut Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "groundnut paste",
+        "meat or fish",
+        "tomato",
+        "onion",
+        "spices"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 36,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "groundnut soup",
+        "peanut soup",
+        "nkate nkwan"
+      ],
+      "notes": "Rich soup; protein and oil content vary."
+    },
+    {
+      "id": "gh_light_soup",
+      "name": "Light Soup",
+      "aliases": [
+        "Ghana Light Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "meat or fish",
+        "tomato",
+        "pepper",
+        "onion",
+        "spices"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 30,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "light soup",
+        "pepper soup ghana",
+        "clear spicy soup"
+      ],
+      "notes": "Tomato-based light soup; protein choice varies."
+    },
+    {
+      "id": "gh_kontomire_stew",
+      "name": "Kontomire Stew",
+      "aliases": [
+        "Cocoyam Leaf Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "cocoyam leaves",
+        "palm oil",
+        "smoked fish",
+        "eggplant",
+        "pepper"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 16,
+      "estimatedFatGrams": 32,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "kontomire",
+        "cocoyam leaf stew",
+        "palava sauce base"
+      ],
+      "notes": "Leafy stew; smoked fish and oil vary."
+    },
+    {
+      "id": "gh_shito",
+      "name": "Shito",
+      "aliases": [
+        "Ghanaian Chili Condiment"
+      ],
+      "category": "condiment",
+      "commonIngredients": [
+        "dried fish",
+        "shrimp powder",
+        "chili",
+        "oil"
+      ],
+      "defaultServingGrams": 30,
+      "estimatedCalories": 120,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 4,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "shito",
+        "black pepper sauce",
+        "ghana hot sauce"
+      ],
+      "notes": "Condiment spoonful; very dense in oil."
+    },
+    {
+      "id": "gh_koko_koose",
+      "name": "Koko with Koose",
+      "aliases": [
+        "Millet Porridge and Bean Fritter"
+      ],
+      "category": "breakfast",
+      "commonIngredients": [
+        "millet porridge",
+        "black-eyed pea fritter",
+        "sugar optional"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 62,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "koko",
+        "koose",
+        "porridge and fritter breakfast"
+      ],
+      "notes": "Street breakfast combo; sugar optional."
+    },
+    {
+      "id": "gh_tuo_zaafi",
+      "name": "Tuo Zaafi",
+      "aliases": [
+        "TZ",
+        "Maize and Cassava Dough"
+      ],
+      "category": "starch",
+      "commonIngredients": [
+        "maize flour",
+        "cassava dough",
+        "water"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 80,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tuo zaafi",
+        "tz",
+        "northern swallow"
+      ],
+      "notes": "Northern staple; served with ayoyo soup."
+    },
+    {
+      "id": "gh_ampesi",
+      "name": "Ampesi",
+      "aliases": [
+        "Boiled Yam and Plantain"
+      ],
+      "category": "boiled dish",
+      "commonIngredients": [
+        "yam",
+        "plantain",
+        "cassava",
+        "onion sauce optional"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 92,
+      "estimatedFatGrams": 4,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "ampesi",
+        "boiled tubers",
+        "yam plantain plate"
+      ],
+      "notes": "Boiled starches; sauce optional adds calories."
+    },
+    {
+      "id": "gh_abom",
+      "name": "Abom",
+      "aliases": [
+        "Mashed Plantain and Palm Oil"
+      ],
+      "category": "side dish",
+      "commonIngredients": [
+        "plantain",
+        "palm oil",
+        "onion",
+        "pepper"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "abom",
+        "mashed plantain",
+        "red oil plantain"
+      ],
+      "notes": "Simple side; palm oil amount varies."
+    },
+    {
+      "id": "gh_palava_sauce",
+      "name": "Palava Sauce",
+      "aliases": [
+        "Palava Sauce Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "cocoyam leaves",
+        "agushie",
+        "smoked fish",
+        "palm oil"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 440,
+      "estimatedProteinGrams": 20,
+      "estimatedCarbsGrams": 14,
+      "estimatedFatGrams": 34,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "palava sauce",
+        "leaf and melon stew",
+        "green stew"
+      ],
+      "notes": "Classic stew; agushie and fish vary."
+    },
+    {
+      "id": "gh_fried_plantain",
+      "name": "Kpakpo Shito Plantain",
+      "aliases": [
+        "Fried Plantain Side"
+      ],
+      "category": "fried side",
+      "commonIngredients": [
+        "plantain",
+        "vegetable oil"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 2,
+      "estimatedCarbsGrams": 44,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "fried plantain",
+        "sweet plantain chips",
+        "kelewele plain"
+      ],
+      "notes": "Simple fried plantain side."
+    },
+    {
+      "id": "gh_gob3",
+      "name": "Gob3",
+      "aliases": [
+        "Gari and Beans",
+        "Red Red Variant"
+      ],
+      "category": "legume dish",
+      "commonIngredients": [
+        "black-eyed peas",
+        "gari",
+        "palm oil",
+        "plantain optional"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 500,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 72,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "gob3",
+        "gari beans",
+        "yor ke gari"
+      ],
+      "notes": "Popular street meal; gari soaks up oil."
+    },
+    {
+      "id": "gh_chinchinga",
+      "name": "Chinchinga",
+      "aliases": [
+        "Ghanaian Kebab"
+      ],
+      "category": "grilled meat",
+      "commonIngredients": [
+        "beef or chicken",
+        "peanut spice",
+        "onion",
+        "oil"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 400,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "chinchinga",
+        "ghana kebab",
+        "suya style skewers"
+      ],
+      "notes": "Night-market skewers; peanut spice adds fat."
+    },
+    {
+      "id": "gh_sobolo",
+      "name": "Sobolo",
+      "aliases": [
+        "Hibiscus Drink"
+      ],
+      "category": "beverage",
+      "commonIngredients": [
+        "hibiscus",
+        "ginger",
+        "pineapple",
+        "sugar"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 100,
+      "estimatedProteinGrams": 0,
+      "estimatedCarbsGrams": 24,
+      "estimatedFatGrams": 0,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "sobolo",
+        "bissap",
+        "hibiscus drink"
+      ],
+      "notes": "Sweetened version assumed; sugar varies."
+    },
+    {
+      "id": "gh_bofrot",
+      "name": "Bofrot",
+      "aliases": [
+        "Ghanaian Puff Puff"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "flour",
+        "yeast",
+        "sugar",
+        "oil"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 5,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "bofrot",
+        "puff puff ghana",
+        "fried dough balls"
+      ],
+      "notes": "Similar to Nigerian puff puff; street portions vary."
+    },
+    {
+      "id": "gh_meat_pie",
+      "name": "Ghana Meat Pie",
+      "aliases": [
+        "Savory Meat Pastry"
+      ],
+      "category": "baked snack",
+      "commonIngredients": [
+        "flour",
+        "minced meat",
+        "potato",
+        "egg wash"
+      ],
+      "defaultServingGrams": 120,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "meat pie",
+        "ghana pastry",
+        "savory pie"
+      ],
+      "notes": "Bakery snack; filling ratio varies."
+    },
+    {
+      "id": "gh_fried_yam",
+      "name": "Fried Yam",
+      "aliases": [
+        "Ghana Fried Yam Chips"
+      ],
+      "category": "fried side",
+      "commonIngredients": [
+        "yam",
+        "vegetable oil",
+        "salt"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "fried yam",
+        "yam chips",
+        "dundun ghana"
+      ],
+      "notes": "Street side; often with pepper sauce."
+    },
+    {
+      "id": "gh_jollof_chicken",
+      "name": "Jollof with Chicken",
+      "aliases": [
+        "Chicken Jollof Plate"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "jollof rice",
+        "grilled or fried chicken",
+        "salad"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 680,
+      "estimatedProteinGrams": 38,
+      "estimatedCarbsGrams": 72,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "jollof chicken",
+        "rice chicken plate",
+        "party chicken jollof"
+      ],
+      "notes": "Popular party plate; chicken skin adds fat."
+    },
+    {
+      "id": "gh_hausa_koko",
+      "name": "Hausa Koko",
+      "aliases": [
+        "Millet Porridge"
+      ],
+      "category": "porridge",
+      "commonIngredients": [
+        "millet flour",
+        "spices",
+        "water"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 240,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 4,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "hausa koko",
+        "millet porridge",
+        "spiced porridge"
+      ],
+      "notes": "Breakfast porridge; often with koose."
+    },
+    {
+      "id": "gh_tatashe_stew",
+      "name": "Tatashe Stew",
+      "aliases": [
+        "Ghanaian Tomato Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "tomato",
+        "pepper",
+        "onion",
+        "oil",
+        "meat optional"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tatashe stew",
+        "red stew",
+        "tomato stew ghana"
+      ],
+      "notes": "Base stew for rice and yam; oil varies."
+    },
+    {
+      "id": "gh_crab_stew",
+      "name": "Crab Stew",
+      "aliases": [
+        "Ghanaian Crab Stew"
+      ],
+      "category": "seafood",
+      "commonIngredients": [
+        "crab",
+        "tomato",
+        "pepper",
+        "onion",
+        "spices"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 12,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "crab stew",
+        "seafood stew ghana",
+        "spicy crab"
+      ],
+      "notes": "Coastal dish; shell weight excluded from edible portion."
+    },
+    {
+      "id": "gh_omo_tuo",
+      "name": "Omo Tuo with Soup",
+      "aliases": [
+        "Rice Balls with Soup"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "rice balls",
+        "groundnut or palm nut soup",
+        "meat"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 560,
+      "estimatedProteinGrams": 24,
+      "estimatedCarbsGrams": 78,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "omo tuo",
+        "rice ball soup",
+        "northern combo"
+      ],
+      "notes": "Northern combo; soup type changes macros."
+    }
+  ]
+}

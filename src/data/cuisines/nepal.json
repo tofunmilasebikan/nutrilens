@@ -1,0 +1,800 @@
+{
+  "country": "Nepal",
+  "isoCode": "NP",
+  "cuisineRegion": "South Asia",
+  "dishes": [
+    {
+      "id": "np_momo",
+      "name": "Momo",
+      "aliases": [
+        "Nepali Dumplings",
+        "Steamed Momo"
+      ],
+      "category": "dumpling",
+      "commonIngredients": [
+        "flour wrapper",
+        "minced meat or vegetables",
+        "onion",
+        "garlic",
+        "ginger",
+        "spices"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 36,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "momo",
+        "steamed dumplings",
+        "nepali dumplings",
+        "crescent dumplings"
+      ],
+      "notes": "Steamed or fried; filling and sauce change calories."
+    },
+    {
+      "id": "np_dal_bhat",
+      "name": "Dal Bhat",
+      "aliases": [
+        "Dal Bhat Tarkari",
+        "Lentil Rice Set"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "rice",
+        "lentil dal",
+        "seasonal vegetables",
+        "pickle",
+        "papad"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 88,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "dal bhat",
+        "rice and lentils",
+        "nepali thali",
+        "daily meal set"
+      ],
+      "notes": "National staple; vegetable and meat sides vary by region."
+    },
+    {
+      "id": "np_gundruk",
+      "name": "Gundruk",
+      "aliases": [
+        "Fermented Leafy Greens"
+      ],
+      "category": "side dish",
+      "commonIngredients": [
+        "fermented mustard or radish leaves",
+        "tomato",
+        "onion",
+        "spices"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 80,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 12,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "gundruk",
+        "fermented greens",
+        "himalayan pickle"
+      ],
+      "notes": "Side condiment; small portion assumed."
+    },
+    {
+      "id": "np_sel_roti",
+      "name": "Sel Roti",
+      "aliases": [
+        "Nepali Ring Bread"
+      ],
+      "category": "fried bread",
+      "commonIngredients": [
+        "rice flour",
+        "sugar",
+        "ghee",
+        "water"
+      ],
+      "defaultServingGrams": 120,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 5,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "sel roti",
+        "ring bread",
+        "festival bread",
+        "rice doughnut"
+      ],
+      "notes": "Festival fried bread; ghee content varies."
+    },
+    {
+      "id": "np_thukpa",
+      "name": "Thukpa",
+      "aliases": [
+        "Nepali Noodle Soup"
+      ],
+      "category": "noodle soup",
+      "commonIngredients": [
+        "wheat noodles",
+        "broth",
+        "vegetables",
+        "meat optional",
+        "spices"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "thukpa",
+        "noodle soup",
+        "himalayan soup"
+      ],
+      "notes": "Tibetan-influenced; meat additions raise protein."
+    },
+    {
+      "id": "np_dhindo",
+      "name": "Dhindo",
+      "aliases": [
+        "Dhido",
+        "Nepali Corn Porridge"
+      ],
+      "category": "starch",
+      "commonIngredients": [
+        "buckwheat or millet flour",
+        "water"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 68,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "dhindo",
+        "thick porridge",
+        "nepali swallow"
+      ],
+      "notes": "Eaten with gundruk or meat; add sides separately."
+    },
+    {
+      "id": "np_gorkhali_lamb",
+      "name": "Gorkhali Lamb",
+      "aliases": [
+        "Gorkhali Khana Lamb"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "lamb",
+        "potato",
+        "tomato",
+        "onion",
+        "nepali spices"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 460,
+      "estimatedProteinGrams": 36,
+      "estimatedCarbsGrams": 14,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "gorkhali lamb",
+        "spiced lamb curry",
+        "himalayan meat"
+      ],
+      "notes": "Hearty curry; fat from lamb cut varies."
+    },
+    {
+      "id": "np_chatamari",
+      "name": "Chatamari",
+      "aliases": [
+        "Nepali Pizza",
+        "Newari Crepe"
+      ],
+      "category": "flatbread",
+      "commonIngredients": [
+        "rice flour batter",
+        "minced meat",
+        "egg",
+        "spices"
+      ],
+      "defaultServingGrams": 180,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "chatamari",
+        "newari pizza",
+        "rice crepe"
+      ],
+      "notes": "Newari specialty; toppings change macros."
+    },
+    {
+      "id": "np_yomari",
+      "name": "Yomari",
+      "aliases": [
+        "Steamed Rice Dumpling Sweet"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "rice flour",
+        "chaku molasses",
+        "sesame"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 260,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 4,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "yomari",
+        "pointed dumpling",
+        "festival sweet"
+      ],
+      "notes": "Festival sweet; chaku filling is sugar-dense."
+    },
+    {
+      "id": "np_kwati",
+      "name": "Kwati",
+      "aliases": [
+        "Nine Bean Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "mixed sprouted beans",
+        "spices",
+        "ginger",
+        "garlic"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 6,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "kwati",
+        "bean soup",
+        "janai purnima soup"
+      ],
+      "notes": "Festival soup; sprouted beans add fiber."
+    },
+    {
+      "id": "np_aloo_tama",
+      "name": "Aloo Tama",
+      "aliases": [
+        "Potato Bamboo Shoot Curry"
+      ],
+      "category": "curry",
+      "commonIngredients": [
+        "potato",
+        "fermented bamboo shoots",
+        "black-eyed peas",
+        "spices"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "aloo tama",
+        "bamboo shoot curry",
+        "newari curry"
+      ],
+      "notes": "Tangy Newari dish; oil amount varies."
+    },
+    {
+      "id": "np_choyla",
+      "name": "Choyla",
+      "aliases": [
+        "Spiced Grilled Meat"
+      ],
+      "category": "grilled meat",
+      "commonIngredients": [
+        "grilled buffalo or goat",
+        "mustard oil",
+        "chili",
+        "spices"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 4,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "choyla",
+        "grilled meat salad",
+        "newari barbecue"
+      ],
+      "notes": "Newari bar snack; mustard oil adds fat."
+    },
+    {
+      "id": "np_bara",
+      "name": "Bara",
+      "aliases": [
+        "Lentil Pancake"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "black lentil batter",
+        "egg optional",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 120,
+      "estimatedCalories": 240,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "bara",
+        "lentil fritter",
+        "newari snack"
+      ],
+      "notes": "Street food; egg topping increases protein."
+    },
+    {
+      "id": "np_sekuwa",
+      "name": "Sekuwa",
+      "aliases": [
+        "Nepali Grilled Skewers"
+      ],
+      "category": "grilled meat",
+      "commonIngredients": [
+        "marinated meat",
+        "mustard oil",
+        "spices",
+        "onion"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "sekuwa",
+        "meat skewers",
+        "nepali kebab"
+      ],
+      "notes": "Popular grill dish; marinade oil affects totals."
+    },
+    {
+      "id": "np_juju_dhau",
+      "name": "Juju Dhau",
+      "aliases": [
+        "King Curd",
+        "Bhaktapur Yogurt"
+      ],
+      "category": "dairy",
+      "commonIngredients": [
+        "buffalo milk yogurt",
+        "sugar optional"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 160,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 6,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "juju dhau",
+        "king curd",
+        "clay pot yogurt"
+      ],
+      "notes": "Dense sweet yogurt; small cup portion."
+    },
+    {
+      "id": "np_samay_baji",
+      "name": "Samay Baji",
+      "aliases": [
+        "Newari Feast Platter"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "beaten rice",
+        "barbecue meat",
+        "egg",
+        "pickles",
+        "beans"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 24,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "samay baji",
+        "newari platter",
+        "festival plate"
+      ],
+      "notes": "Complex platter; components vary by occasion."
+    },
+    {
+      "id": "np_gundruk_achar",
+      "name": "Gundruk Ko Achar",
+      "aliases": [
+        "Gundruk Pickle"
+      ],
+      "category": "pickle",
+      "commonIngredients": [
+        "gundruk",
+        "tomato",
+        "chili",
+        "mustard oil"
+      ],
+      "defaultServingGrams": 80,
+      "estimatedCalories": 60,
+      "estimatedProteinGrams": 2,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 3,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "gundruk pickle",
+        "fermented side",
+        "achar"
+      ],
+      "notes": "Condiment serving; eaten in small amounts."
+    },
+    {
+      "id": "np_alu_dum",
+      "name": "Alu Dum",
+      "aliases": [
+        "Nepali Potato Curry"
+      ],
+      "category": "curry",
+      "commonIngredients": [
+        "potato",
+        "tomato",
+        "onion",
+        "turmeric",
+        "spices"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "alu dum",
+        "potato curry",
+        "nepali aloo"
+      ],
+      "notes": "Vegetarian side; oil content varies."
+    },
+    {
+      "id": "np_vegetable_pulao",
+      "name": "Nepali Vegetable Pulao",
+      "aliases": [
+        "Veg Pulao"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "mixed vegetables",
+        "spices",
+        "ghee"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 72,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "vegetable pulao",
+        "spiced rice",
+        "nepali pulao"
+      ],
+      "notes": "Festive rice; ghee increases fat."
+    },
+    {
+      "id": "np_masu_achar",
+      "name": "Masu Ko Achar",
+      "aliases": [
+        "Spiced Meat Pickle"
+      ],
+      "category": "pickle",
+      "commonIngredients": [
+        "grilled meat",
+        "mustard oil",
+        "spices",
+        "herbs"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 220,
+      "estimatedProteinGrams": 22,
+      "estimatedCarbsGrams": 4,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "masu achar",
+        "meat pickle",
+        "spiced meat side"
+      ],
+      "notes": "Side dish; small portion with dal bhat."
+    },
+    {
+      "id": "np_phapar_roti",
+      "name": "Phapar ko Roti",
+      "aliases": [
+        "Buckwheat Flatbread"
+      ],
+      "category": "flatbread",
+      "commonIngredients": [
+        "buckwheat flour",
+        "water"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 220,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 44,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "phapar roti",
+        "buckwheat bread",
+        "himalayan flatbread"
+      ],
+      "notes": "Simple highland bread; usually with vegetables."
+    },
+    {
+      "id": "np_roti_tarkari",
+      "name": "Roti Tarkari",
+      "aliases": [
+        "Flatbread with Vegetables"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "wheat roti",
+        "seasonal vegetable curry"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 62,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "roti tarkari",
+        "bread and curry",
+        "simple nepali meal"
+      ],
+      "notes": "Everyday vegetarian meal."
+    },
+    {
+      "id": "np_kheer",
+      "name": "Kheer",
+      "aliases": [
+        "Nepali Rice Pudding"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "rice",
+        "milk",
+        "sugar",
+        "cardamom",
+        "nuts"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "kheer",
+        "rice pudding",
+        "nepali dessert"
+      ],
+      "notes": "Festival dessert; nuts and sugar vary."
+    },
+    {
+      "id": "np_thakali_khana",
+      "name": "Thakali Khana Set",
+      "aliases": [
+        "Thakali Thali"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "rice",
+        "dal",
+        "meat curry",
+        "vegetables",
+        "pickle",
+        "buckwheat"
+      ],
+      "defaultServingGrams": 550,
+      "estimatedCalories": 620,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 78,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "thakali khana",
+        "thakali thali",
+        "mustang meal set"
+      ],
+      "notes": "Regional thali; meat and buckwheat portions vary."
+    },
+    {
+      "id": "np_chow_mein",
+      "name": "Nepali Chow Mein",
+      "aliases": [
+        "Nepali Fried Noodles"
+      ],
+      "category": "noodle dish",
+      "commonIngredients": [
+        "wheat noodles",
+        "vegetables",
+        "soy sauce",
+        "oil",
+        "meat optional"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "chow mein",
+        "fried noodles",
+        "nepali noodles"
+      ],
+      "notes": "Street-style noodles; oil and meat vary."
+    },
+    {
+      "id": "np_taas",
+      "name": "Taas",
+      "aliases": [
+        "Spicy Grilled Meat Plate"
+      ],
+      "category": "grilled meat",
+      "commonIngredients": [
+        "marinated grilled meat",
+        "spices",
+        "onion",
+        "oil"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 400,
+      "estimatedProteinGrams": 36,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "taas",
+        "grilled meat plate",
+        "spicy meat"
+      ],
+      "notes": "Popular with beer; portion sizes vary."
+    },
+    {
+      "id": "np_shyakpa",
+      "name": "Shyakpa",
+      "aliases": [
+        "Sherpa Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "meat",
+        "potato",
+        "dried vegetables",
+        "spices",
+        "broth"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 24,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "shyakpa",
+        "sherpa stew",
+        "himalayan meat stew"
+      ],
+      "notes": "Highland stew; dried ingredients vary."
+    },
+    {
+      "id": "np_bhatmas_sadeko",
+      "name": "Bhatmas Sadeko",
+      "aliases": [
+        "Spiced Soybean Salad"
+      ],
+      "category": "salad",
+      "commonIngredients": [
+        "roasted soybeans",
+        "onion",
+        "tomato",
+        "chili",
+        "lemon"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 200,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "bhatmas sadeko",
+        "soybean salad",
+        "spiced soybeans"
+      ],
+      "notes": "Bar snack; relatively predictable ingredients."
+    },
+    {
+      "id": "np_golgappa",
+      "name": "Golgappa",
+      "aliases": [
+        "Pani Puri",
+        "Nepali Street Snack"
+      ],
+      "category": "street food",
+      "commonIngredients": [
+        "crispy puri shells",
+        "spiced water",
+        "potato",
+        "chickpeas"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 220,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 36,
+      "estimatedFatGrams": 6,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "golgappa",
+        "pani puri",
+        "crispy water balls"
+      ],
+      "notes": "Street portions often 6-8 pieces per serving."
+    },
+    {
+      "id": "np_sukuti",
+      "name": "Sukuti",
+      "aliases": [
+        "Dried Meat Curry"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "dried buffalo or goat meat",
+        "tomato",
+        "onion",
+        "spices"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 40,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "sukuti",
+        "dried meat",
+        "nepali jerky curry"
+      ],
+      "notes": "Protein-rich; rehydrated in curry sauce."
+    }
+  ]
+}

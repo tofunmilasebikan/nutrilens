@@ -1,0 +1,803 @@
+{
+  "country": "Italy",
+  "isoCode": "IT",
+  "cuisineRegion": "Southern Europe",
+  "dishes": [
+    {
+      "id": "it_pasta",
+      "name": "Pasta",
+      "aliases": [
+        "Spaghetti",
+        "Italian Pasta"
+      ],
+      "category": "pasta",
+      "commonIngredients": [
+        "durum wheat pasta",
+        "tomato or olive oil sauce",
+        "parmesan"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 68,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "pasta",
+        "spaghetti plate",
+        "noodle dish",
+        "italian pasta"
+      ],
+      "notes": "Generic pasta serving; cream sauces much higher in fat."
+    },
+    {
+      "id": "it_pizza_margherita",
+      "name": "Pizza Margherita",
+      "aliases": [
+        "Margherita Pizza"
+      ],
+      "category": "pizza",
+      "commonIngredients": [
+        "pizza dough",
+        "tomato",
+        "mozzarella",
+        "basil",
+        "olive oil"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 680,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 78,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "pizza margherita",
+        "cheese pizza",
+        "neapolitan pizza",
+        "red pizza"
+      ],
+      "notes": "Two-slice estimate; wood-fired vs chain varies."
+    },
+    {
+      "id": "it_risotto",
+      "name": "Risotto",
+      "aliases": [
+        "Italian Risotto"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "arborio rice",
+        "broth",
+        "parmesan",
+        "butter",
+        "wine"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "risotto",
+        "creamy rice",
+        "italian rice dish"
+      ],
+      "notes": "Milanese saffron or mushroom; butter and cheese drive fat."
+    },
+    {
+      "id": "it_lasagna",
+      "name": "Lasagna",
+      "aliases": [
+        "Italian Lasagna"
+      ],
+      "category": "pasta",
+      "commonIngredients": [
+        "pasta sheets",
+        "ragu",
+        "bechamel",
+        "parmesan"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "lasagna",
+        "layered pasta bake",
+        "baked pasta"
+      ],
+      "notes": "Rich baked pasta; portion size varies at restaurants."
+    },
+    {
+      "id": "it_tiramisu",
+      "name": "Tiramisu",
+      "aliases": [
+        "Italian Tiramisu"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "mascarpone",
+        "ladyfingers",
+        "espresso",
+        "cocoa",
+        "egg"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "tiramisu",
+        "coffee dessert",
+        "mascarpone cake"
+      ],
+      "notes": "Standard slice; alcohol and cream dense."
+    },
+    {
+      "id": "it_carbonara",
+      "name": "Carbonara",
+      "aliases": [
+        "Pasta Carbonara"
+      ],
+      "category": "pasta",
+      "commonIngredients": [
+        "spaghetti",
+        "egg",
+        "pecorino",
+        "guanciale",
+        "pepper"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 620,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 32,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "carbonara",
+        "creamy egg pasta",
+        "guanciale pasta"
+      ],
+      "notes": "Roman classic; pork fat and cheese rich."
+    },
+    {
+      "id": "it_ravioli",
+      "name": "Ravioli",
+      "aliases": [
+        "Cheese or Meat Ravioli"
+      ],
+      "category": "pasta",
+      "commonIngredients": [
+        "pasta pockets",
+        "ricotta or meat filling",
+        "sage butter or tomato sauce"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "ravioli",
+        "stuffed pasta",
+        "pasta pockets"
+      ],
+      "notes": "Filling and sauce change macros significantly."
+    },
+    {
+      "id": "it_gnocchi",
+      "name": "Gnocchi",
+      "aliases": [
+        "Potato Gnocchi"
+      ],
+      "category": "pasta",
+      "commonIngredients": [
+        "potato",
+        "flour",
+        "egg",
+        "sauce",
+        "parmesan"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "gnocchi",
+        "potato dumplings",
+        "soft pasta pillows"
+      ],
+      "notes": "Potato dumplings; pesto or gorgonzola sauce varies."
+    },
+    {
+      "id": "it_minestrone",
+      "name": "Minestrone",
+      "aliases": [
+        "Italian Vegetable Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "beans",
+        "vegetables",
+        "pasta or rice",
+        "tomato broth"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 240,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 4,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "minestrone",
+        "vegetable soup",
+        "italian soup bowl"
+      ],
+      "notes": "Broth-based; relatively predictable vegetable soup."
+    },
+    {
+      "id": "it_bruschetta",
+      "name": "Bruschetta",
+      "aliases": [
+        "Tomato Bruschetta"
+      ],
+      "category": "appetizer",
+      "commonIngredients": [
+        "grilled bread",
+        "tomato",
+        "garlic",
+        "basil",
+        "olive oil"
+      ],
+      "defaultServingGrams": 120,
+      "estimatedCalories": 220,
+      "estimatedProteinGrams": 5,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "bruschetta",
+        "tomato bread",
+        "grilled bread topping"
+      ],
+      "notes": "Two-piece appetizer estimate."
+    },
+    {
+      "id": "it_caprese",
+      "name": "Caprese Salad",
+      "aliases": [
+        "Insalata Caprese"
+      ],
+      "category": "salad",
+      "commonIngredients": [
+        "tomato",
+        "mozzarella",
+        "basil",
+        "olive oil"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "caprese",
+        "tomato mozzarella salad",
+        "caprese salad"
+      ],
+      "notes": "Simple salad; mozzarella and oil drive fat."
+    },
+    {
+      "id": "it_ossobuco",
+      "name": "Ossobuco",
+      "aliases": [
+        "Braised Veal Shanks"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "veal shank",
+        "white wine",
+        "broth",
+        "vegetables",
+        "gremolata"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 42,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "ossobuco",
+        "braised veal",
+        "milanese shank"
+      ],
+      "notes": "Slow-braised; marrow adds fat."
+    },
+    {
+      "id": "it_saltimbocca",
+      "name": "Saltimbocca",
+      "aliases": [
+        "Veal with Prosciutto and Sage"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "veal",
+        "prosciutto",
+        "sage",
+        "white wine",
+        "butter"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 4,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "saltimbocca",
+        "veal prosciutto",
+        "roman veal"
+      ],
+      "notes": "Roman dish; butter and prosciutto add fat."
+    },
+    {
+      "id": "it_polenta",
+      "name": "Polenta",
+      "aliases": [
+        "Italian Cornmeal"
+      ],
+      "category": "starch",
+      "commonIngredients": [
+        "cornmeal",
+        "water",
+        "parmesan",
+        "butter optional"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "polenta",
+        "corn mush",
+        "yellow porridge"
+      ],
+      "notes": "Soft polenta; butter and cheese optional."
+    },
+    {
+      "id": "it_arancini",
+      "name": "Arancini",
+      "aliases": [
+        "Sicilian Rice Balls"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "risotto rice",
+        "ragu",
+        "mozzarella",
+        "breadcrumbs",
+        "oil"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "arancini",
+        "fried rice balls",
+        "stuffed rice ball"
+      ],
+      "notes": "Two-ball estimate; deep-fried."
+    },
+    {
+      "id": "it_focaccia",
+      "name": "Focaccia",
+      "aliases": [
+        "Italian Focaccia Bread"
+      ],
+      "category": "bread",
+      "commonIngredients": [
+        "flour",
+        "olive oil",
+        "rosemary",
+        "salt"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 7,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "focaccia",
+        "olive oil bread",
+        "flat oven bread"
+      ],
+      "notes": "Oil-rich bread; slice or square portion."
+    },
+    {
+      "id": "it_panini",
+      "name": "Panini",
+      "aliases": [
+        "Italian Grilled Sandwich"
+      ],
+      "category": "sandwich",
+      "commonIngredients": [
+        "ciabatta",
+        "ham",
+        "mozzarella",
+        "tomato",
+        "olive oil"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "panini",
+        "grilled sandwich",
+        "pressed sandwich"
+      ],
+      "notes": "Fillings vary; cheese and cured meat common."
+    },
+    {
+      "id": "it_pesto_pasta",
+      "name": "Pesto Pasta",
+      "aliases": [
+        "Pasta al Pesto"
+      ],
+      "category": "pasta",
+      "commonIngredients": [
+        "pasta",
+        "basil pesto",
+        "pine nuts",
+        "parmesan",
+        "olive oil"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 560,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "pesto pasta",
+        "green sauce pasta",
+        "genovese pesto"
+      ],
+      "notes": "Pesto is calorie-dense from nuts and oil."
+    },
+    {
+      "id": "it_bolognese",
+      "name": "Bolognese",
+      "aliases": [
+        "Spaghetti Bolognese",
+        "Ragù alla Bolognese"
+      ],
+      "category": "pasta",
+      "commonIngredients": [
+        "pasta",
+        "ground beef",
+        "tomato",
+        "onion",
+        "carrot",
+        "celery",
+        "wine"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 580,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 62,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "bolognese",
+        "meat sauce pasta",
+        "ragu pasta"
+      ],
+      "notes": "Meat sauce pasta; parmesan adds fat."
+    },
+    {
+      "id": "it_eggplant_parm",
+      "name": "Melanzane alla Parmigiana",
+      "aliases": [
+        "Eggplant Parmesan"
+      ],
+      "category": "baked dish",
+      "commonIngredients": [
+        "eggplant",
+        "tomato sauce",
+        "mozzarella",
+        "parmesan"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "eggplant parmesan",
+        "melanzane",
+        "layered eggplant bake"
+      ],
+      "notes": "Baked not fried version assumed; cheese-rich."
+    },
+    {
+      "id": "it_caponata",
+      "name": "Caponata",
+      "aliases": [
+        "Sicilian Eggplant Stew"
+      ],
+      "category": "vegetable dish",
+      "commonIngredients": [
+        "eggplant",
+        "tomato",
+        "celery",
+        "olives",
+        "capers",
+        "vinegar"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 220,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 22,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "caponata",
+        "sicilian eggplant",
+        "sweet sour vegetables"
+      ],
+      "notes": "Sicilian antipasto; olive oil moderate."
+    },
+    {
+      "id": "it_panna_cotta",
+      "name": "Panna Cotta",
+      "aliases": [
+        "Italian Cooked Cream"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "cream",
+        "sugar",
+        "gelatin",
+        "vanilla"
+      ],
+      "defaultServingGrams": 120,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "panna cotta",
+        "cream dessert",
+        "set cream"
+      ],
+      "notes": "Small cup; cream-dominated dessert."
+    },
+    {
+      "id": "it_cannoli",
+      "name": "Cannoli",
+      "aliases": [
+        "Sicilian Cannoli"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "fried pastry shell",
+        "ricotta filling",
+        "sugar",
+        "chocolate chips"
+      ],
+      "defaultServingGrams": 80,
+      "estimatedCalories": 300,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "cannoli",
+        "pastry tube dessert",
+        "ricotta dessert"
+      ],
+      "notes": "One cannolo; filling sweetness varies."
+    },
+    {
+      "id": "it_gelato",
+      "name": "Gelato",
+      "aliases": [
+        "Italian Ice Cream"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "milk",
+        "sugar",
+        "flavoring"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 200,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "gelato",
+        "italian ice cream",
+        "scoop dessert"
+      ],
+      "notes": "Single scoop estimate; nut flavors higher fat."
+    },
+    {
+      "id": "it_prosciutto_melone",
+      "name": "Prosciutto e Melone",
+      "aliases": [
+        "Ham and Melon"
+      ],
+      "category": "appetizer",
+      "commonIngredients": [
+        "prosciutto",
+        "cantaloupe"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 180,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 14,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "prosciutto melon",
+        "ham and melon",
+        "summer antipasto"
+      ],
+      "notes": "Simple two-ingredient appetizer."
+    },
+    {
+      "id": "it_ribollita",
+      "name": "Ribollita",
+      "aliases": [
+        "Tuscan Bread and Bean Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "cannellini beans",
+        "kale",
+        "bread",
+        "tomato",
+        "olive oil"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "ribollita",
+        "bread soup",
+        "tuscan bean soup"
+      ],
+      "notes": "Hearty peasant soup; bread thickens broth."
+    },
+    {
+      "id": "it_vitello_tonnato",
+      "name": "Vitello Tonnato",
+      "aliases": [
+        "Veal with Tuna Sauce"
+      ],
+      "category": "cold dish",
+      "commonIngredients": [
+        "sliced veal",
+        "tuna caper sauce",
+        "mayonnaise base"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "vitello tonnato",
+        "veal tuna sauce",
+        "cold veal plate"
+      ],
+      "notes": "Summer antipasto; sauce adds fat."
+    },
+    {
+      "id": "it_cacio_e_pepe",
+      "name": "Cacio e Pepe",
+      "aliases": [
+        "Cheese and Pepper Pasta"
+      ],
+      "category": "pasta",
+      "commonIngredients": [
+        "tonnarelli",
+        "pecorino romano",
+        "black pepper"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 22,
+      "estimatedCarbsGrams": 62,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "cacio e pepe",
+        "cheese pepper pasta",
+        "roman pasta"
+      ],
+      "notes": "Roman pasta; cheese-heavy sauce."
+    },
+    {
+      "id": "it_zuppa_pesce",
+      "name": "Zuppa di Pesce",
+      "aliases": [
+        "Italian Fish Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "mixed seafood",
+        "tomato",
+        "wine",
+        "garlic",
+        "bread"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 36,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "fish soup",
+        "zuppa di pesce",
+        "seafood stew italian"
+      ],
+      "notes": "Coastal soup; seafood mix varies."
+    },
+    {
+      "id": "it_suppli",
+      "name": "Supplì",
+      "aliases": [
+        "Roman Rice Croquettes"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "risotto rice",
+        "mozzarella",
+        "tomato ragu",
+        "breadcrumbs",
+        "oil"
+      ],
+      "defaultServingGrams": 120,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 36,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "suppli",
+        "rice croquette",
+        "roman arancini style"
+      ],
+      "notes": "Two-piece snack; mozzarella center adds fat."
+    }
+  ]
+}

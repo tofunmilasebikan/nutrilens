@@ -1,0 +1,786 @@
+{
+  "country": "India",
+  "isoCode": "IN",
+  "cuisineRegion": "South Asia",
+  "dishes": [
+    {
+      "id": "in_biryani",
+      "name": "Biryani",
+      "aliases": [
+        "Chicken Biryani",
+        "Hyderabadi Biryani"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "basmati rice",
+        "meat or vegetables",
+        "yogurt",
+        "spices",
+        "ghee",
+        "fried onion"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 580,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 68,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "biryani",
+        "layered rice",
+        "spiced rice pot",
+        "dum biryani"
+      ],
+      "notes": "Regional styles vary widely in oil and meat content."
+    },
+    {
+      "id": "in_dosa",
+      "name": "Dosa",
+      "aliases": [
+        "Plain Dosa",
+        "Crispy Rice Crepe"
+      ],
+      "category": "flatbread",
+      "commonIngredients": [
+        "fermented rice and lentil batter",
+        "oil"
+      ],
+      "defaultServingGrams": 180,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "dosa",
+        "crispy crepe",
+        "south indian crepe"
+      ],
+      "notes": "Plain dosa; chutney and sambar add calories separately."
+    },
+    {
+      "id": "in_butter_chicken",
+      "name": "Butter Chicken",
+      "aliases": [
+        "Murgh Makhani"
+      ],
+      "category": "curry",
+      "commonIngredients": [
+        "chicken",
+        "tomato",
+        "butter",
+        "cream",
+        "spices"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 12,
+      "estimatedFatGrams": 32,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "butter chicken",
+        "orange curry",
+        "makhani chicken"
+      ],
+      "notes": "Restaurant portions often creamier and higher calorie."
+    },
+    {
+      "id": "in_samosa",
+      "name": "Samosa",
+      "aliases": [
+        "Indian Samosa"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "flour pastry",
+        "spiced potato filling",
+        "peas",
+        "oil"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 260,
+      "estimatedProteinGrams": 5,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "samosa",
+        "triangular pastry",
+        "fried snack"
+      ],
+      "notes": "Standard two-piece snack estimate."
+    },
+    {
+      "id": "in_paneer_tikka",
+      "name": "Paneer Tikka",
+      "aliases": [
+        "Grilled Paneer Skewers"
+      ],
+      "category": "grilled dish",
+      "commonIngredients": [
+        "paneer",
+        "yogurt marinade",
+        "bell pepper",
+        "onion",
+        "spices"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 22,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "paneer tikka",
+        "grilled cheese skewers",
+        "tandoor paneer"
+      ],
+      "notes": "Marinade and oil brushing affect fat content."
+    },
+    {
+      "id": "in_chole_bhature",
+      "name": "Chole Bhature",
+      "aliases": [
+        "Chana Bhatura"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "chickpea curry",
+        "fried bread",
+        "onion",
+        "pickle"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 680,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 82,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "chole bhature",
+        "chickpea and fried bread",
+        "punjabi breakfast"
+      ],
+      "notes": "Heavy breakfast; bhatura oil absorption varies."
+    },
+    {
+      "id": "in_palak_paneer",
+      "name": "Palak Paneer",
+      "aliases": [
+        "Spinach Paneer Curry"
+      ],
+      "category": "curry",
+      "commonIngredients": [
+        "spinach",
+        "paneer",
+        "cream",
+        "onion",
+        "spices"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 14,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "palak paneer",
+        "spinach curry",
+        "green paneer"
+      ],
+      "notes": "Cream amount strongly affects calories."
+    },
+    {
+      "id": "in_idli",
+      "name": "Idli",
+      "aliases": [
+        "Steamed Rice Cakes"
+      ],
+      "category": "steamed dish",
+      "commonIngredients": [
+        "fermented rice and urad dal batter"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 160,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 1,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "idli",
+        "steamed rice cakes",
+        "white round cakes"
+      ],
+      "notes": "Steamed and predictable; sambar/chutney add separately."
+    },
+    {
+      "id": "in_masala_dosa",
+      "name": "Masala Dosa",
+      "aliases": [
+        "Potato Stuffed Dosa"
+      ],
+      "category": "flatbread",
+      "commonIngredients": [
+        "dosa batter",
+        "spiced potato filling",
+        "oil"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "masala dosa",
+        "stuffed crepe",
+        "potato dosa"
+      ],
+      "notes": "Filling and oil for crispness vary by vendor."
+    },
+    {
+      "id": "in_tandoori_chicken",
+      "name": "Tandoori Chicken",
+      "aliases": [
+        "Tandoori Murgh"
+      ],
+      "category": "grilled meat",
+      "commonIngredients": [
+        "chicken",
+        "yogurt",
+        "tandoori spices",
+        "lemon"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 42,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tandoori chicken",
+        "red grilled chicken",
+        "clay oven chicken"
+      ],
+      "notes": "Skin-on pieces increase fat; dry rub vs oil basting varies."
+    },
+    {
+      "id": "in_rogan_josh",
+      "name": "Rogan Josh",
+      "aliases": [
+        "Kashmiri Lamb Curry"
+      ],
+      "category": "curry",
+      "commonIngredients": [
+        "lamb",
+        "yogurt",
+        "kashmiri chili",
+        "spices"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 460,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 30,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "rogan josh",
+        "red lamb curry",
+        "kashmiri curry"
+      ],
+      "notes": "Rich lamb curry; fat from meat cut varies."
+    },
+    {
+      "id": "in_dal_makhani",
+      "name": "Dal Makhani",
+      "aliases": [
+        "Black Lentil Dal"
+      ],
+      "category": "legume dish",
+      "commonIngredients": [
+        "black lentils",
+        "kidney beans",
+        "butter",
+        "cream",
+        "tomato"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "dal makhani",
+        "black dal",
+        "creamy lentils"
+      ],
+      "notes": "Restaurant versions often very butter-rich."
+    },
+    {
+      "id": "in_pav_bhaji",
+      "name": "Pav Bhaji",
+      "aliases": [
+        "Spiced Vegetable Mash with Bread"
+      ],
+      "category": "street food",
+      "commonIngredients": [
+        "mixed vegetables",
+        "butter",
+        "pav bread",
+        "spices"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "pav bhaji",
+        "mashed vegetable bread",
+        "street mash"
+      ],
+      "notes": "Butter-heavy street classic; portion sizes large."
+    },
+    {
+      "id": "in_rajma_chawal",
+      "name": "Rajma Chawal",
+      "aliases": [
+        "Kidney Bean Curry with Rice"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "kidney beans",
+        "tomato",
+        "rice",
+        "onion",
+        "spices"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 78,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "rajma chawal",
+        "bean curry rice",
+        "north indian staple"
+      ],
+      "notes": "Comfort meal; ghee drizzle optional."
+    },
+    {
+      "id": "in_chicken_tikka_masala",
+      "name": "Chicken Tikka Masala",
+      "aliases": [
+        "Tikka Masala"
+      ],
+      "category": "curry",
+      "commonIngredients": [
+        "grilled chicken",
+        "tomato cream sauce",
+        "spices"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 460,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 14,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tikka masala",
+        "orange chicken curry",
+        "creamy chicken"
+      ],
+      "notes": "British-Indian favorite; cream content varies."
+    },
+    {
+      "id": "in_naan",
+      "name": "Naan",
+      "aliases": [
+        "Indian Flatbread"
+      ],
+      "category": "bread",
+      "commonIngredients": [
+        "flour",
+        "yogurt",
+        "yeast",
+        "butter"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 6,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "naan",
+        "tandoor bread",
+        "flatbread"
+      ],
+      "notes": "Butter-topped naan adds significant fat."
+    },
+    {
+      "id": "in_paratha",
+      "name": "Paratha",
+      "aliases": [
+        "Stuffed Flatbread"
+      ],
+      "category": "bread",
+      "commonIngredients": [
+        "whole wheat flour",
+        "potato or paneer filling",
+        "ghee"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "paratha",
+        "layered bread",
+        "stuffed flatbread"
+      ],
+      "notes": "Ghee layers increase calories; filling varies."
+    },
+    {
+      "id": "in_vada_pav",
+      "name": "Vada Pav",
+      "aliases": [
+        "Mumbai Potato Burger"
+      ],
+      "category": "street food",
+      "commonIngredients": [
+        "potato fritter",
+        "pav bread",
+        "chutney"
+      ],
+      "defaultServingGrams": 180,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "vada pav",
+        "potato slider",
+        "mumbai burger"
+      ],
+      "notes": "Street snack; frying oil affects totals."
+    },
+    {
+      "id": "in_dhokla",
+      "name": "Dhokla",
+      "aliases": [
+        "Steamed Gram Flour Cake"
+      ],
+      "category": "steamed snack",
+      "commonIngredients": [
+        "gram flour",
+        "yogurt",
+        "mustard seeds",
+        "curry leaves"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 200,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 6,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "dhokla",
+        "steamed yellow cake",
+        "gujarati snack"
+      ],
+      "notes": "Steamed and relatively predictable."
+    },
+    {
+      "id": "in_poha",
+      "name": "Poha",
+      "aliases": [
+        "Flattened Rice Breakfast"
+      ],
+      "category": "breakfast",
+      "commonIngredients": [
+        "flattened rice",
+        "onion",
+        "peanut",
+        "turmeric",
+        "mustard seeds"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "poha",
+        "beaten rice",
+        "indian breakfast rice"
+      ],
+      "notes": "Light breakfast; peanut and oil vary."
+    },
+    {
+      "id": "in_upma",
+      "name": "Upma",
+      "aliases": [
+        "Semolina Porridge"
+      ],
+      "category": "breakfast",
+      "commonIngredients": [
+        "semolina",
+        "vegetables",
+        "mustard seeds",
+        "oil"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "upma",
+        "savory semolina",
+        "south indian breakfast"
+      ],
+      "notes": "Oil for tempering affects fat content."
+    },
+    {
+      "id": "in_rasgulla",
+      "name": "Rasgulla",
+      "aliases": [
+        "Spongy Milk Sweet"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "chenna",
+        "sugar syrup"
+      ],
+      "defaultServingGrams": 80,
+      "estimatedCalories": 180,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "rasgulla",
+        "white syrup balls",
+        "bengali sweet"
+      ],
+      "notes": "Two-piece serving; syrup sugar dominates."
+    },
+    {
+      "id": "in_gulab_jamun",
+      "name": "Gulab Jamun",
+      "aliases": [
+        "Milk Solid Dumplings in Syrup"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "khoya",
+        "flour",
+        "sugar syrup",
+        "cardamom"
+      ],
+      "defaultServingGrams": 80,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "gulab jamun",
+        "brown syrup balls",
+        "indian dessert"
+      ],
+      "notes": "Very calorie-dense; two pieces assumed."
+    },
+    {
+      "id": "in_lassi",
+      "name": "Lassi",
+      "aliases": [
+        "Yogurt Drink"
+      ],
+      "category": "beverage",
+      "commonIngredients": [
+        "yogurt",
+        "water",
+        "sugar or salt"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 180,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 24,
+      "estimatedFatGrams": 6,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "lassi",
+        "yogurt drink",
+        "mango lassi base"
+      ],
+      "notes": "Sweet lassi assumed; mango version higher in sugar."
+    },
+    {
+      "id": "in_fish_curry",
+      "name": "Fish Curry",
+      "aliases": [
+        "Indian Fish Curry"
+      ],
+      "category": "curry",
+      "commonIngredients": [
+        "fish",
+        "tomato",
+        "coconut or mustard",
+        "spices"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "fish curry",
+        "spiced fish stew",
+        "coastal curry"
+      ],
+      "notes": "Coastal vs Bengali styles differ in coconut/oil."
+    },
+    {
+      "id": "in_aloo_paratha",
+      "name": "Aloo Paratha",
+      "aliases": [
+        "Potato Stuffed Paratha"
+      ],
+      "category": "bread",
+      "commonIngredients": [
+        "wheat flour",
+        "spiced potato",
+        "ghee",
+        "butter"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 400,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "aloo paratha",
+        "potato paratha",
+        "stuffed bread"
+      ],
+      "notes": "Often served with butter and pickle."
+    },
+    {
+      "id": "in_malai_kofta",
+      "name": "Malai Kofta",
+      "aliases": [
+        "Creamy Vegetable Balls"
+      ],
+      "category": "curry",
+      "commonIngredients": [
+        "vegetable kofta",
+        "tomato cream sauce",
+        "cashew",
+        "spices"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 30,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "malai kofta",
+        "cream ball curry",
+        "vegetarian kofta"
+      ],
+      "notes": "Rich restaurant dish; frying and cream vary."
+    },
+    {
+      "id": "in_baingan_bharta",
+      "name": "Baingan Bharta",
+      "aliases": [
+        "Smoky Eggplant Mash"
+      ],
+      "category": "curry",
+      "commonIngredients": [
+        "roasted eggplant",
+        "tomato",
+        "onion",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 220,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "baingan bharta",
+        "smoky eggplant",
+        "mashed aubergine"
+      ],
+      "notes": "Smoky vegetarian side; oil for tempering varies."
+    },
+    {
+      "id": "in_jeera_rice",
+      "name": "Jeera Rice",
+      "aliases": [
+        "Cumin Rice"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "basmati rice",
+        "cumin",
+        "ghee",
+        "bay leaf"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "jeera rice",
+        "cumin rice",
+        "fragrant rice"
+      ],
+      "notes": "Simple side; ghee amount predictable in recipes."
+    },
+    {
+      "id": "in_jalebi",
+      "name": "Jalebi",
+      "aliases": [
+        "Fried Sweet Spirals"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "flour batter",
+        "sugar syrup",
+        "oil"
+      ],
+      "defaultServingGrams": 80,
+      "estimatedCalories": 300,
+      "estimatedProteinGrams": 2,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "jalebi",
+        "orange spirals",
+        "syrup sweets"
+      ],
+      "notes": "Deep-fried and syrup-soaked; very dense."
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "country": "Morocco",
+  "isoCode": "MA",
+  "cuisineRegion": "North Africa",
+  "dishes": [
+    {
+      "id": "ma_tagine",
+      "name": "Tagine",
+      "aliases": [
+        "Moroccan Tagine",
+        "Lamb Tagine"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "meat",
+        "onion",
+        "olive oil",
+        "preserved lemon",
+        "olives",
+        "spices"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tagine",
+        "clay pot stew",
+        "moroccan tagine",
+        "slow cooked stew"
+      ],
+      "notes": "Meat type and olive oil quantity vary by recipe."
+    },
+    {
+      "id": "ma_zaalouk",
+      "name": "Zaalouk",
+      "aliases": [
+        "Moroccan Eggplant Dip"
+      ],
+      "category": "dip",
+      "commonIngredients": [
+        "eggplant",
+        "tomato",
+        "garlic",
+        "olive oil",
+        "spices"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 180,
+      "estimatedProteinGrams": 3,
+      "estimatedCarbsGrams": 14,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "zaalouk",
+        "eggplant salad",
+        "moroccan dip"
+      ],
+      "notes": "Olive oil is main calorie driver."
+    },
+    {
+      "id": "ma_couscous",
+      "name": "Couscous",
+      "aliases": [
+        "Moroccan Couscous",
+        "Friday Couscous"
+      ],
+      "category": "grain dish",
+      "commonIngredients": [
+        "semolina couscous",
+        "vegetables",
+        "chickpeas",
+        "meat broth",
+        "raisins"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 22,
+      "estimatedCarbsGrams": 72,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "couscous plate",
+        "steamed couscous",
+        "seven vegetable couscous"
+      ],
+      "notes": "Large festive portions common on Fridays."
+    },
+    {
+      "id": "ma_harira",
+      "name": "Harira",
+      "aliases": [
+        "Moroccan Lentil Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "lentils",
+        "chickpeas",
+        "tomato",
+        "celery",
+        "meat",
+        "flour"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "harira",
+        "ramadan soup",
+        "moroccan lentil soup"
+      ],
+      "notes": "Ramadan staple; meat optional versions lower protein."
+    },
+    {
+      "id": "ma_pastilla",
+      "name": "Pastilla",
+      "aliases": [
+        "Bastilla",
+        "Chicken Pie"
+      ],
+      "category": "pastry",
+      "commonIngredients": [
+        "phyllo",
+        "chicken",
+        "almonds",
+        "eggs",
+        "cinnamon",
+        "sugar",
+        "butter"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 24,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "pastilla",
+        "sweet savory pie",
+        "bastilla"
+      ],
+      "notes": "Festive dish; sweet and savory layers hard to standardize."
+    },
+    {
+      "id": "ma_mechoui",
+      "name": "Mechoui",
+      "aliases": [
+        "Moroccan Roast Lamb"
+      ],
+      "category": "grilled meat",
+      "commonIngredients": [
+        "lamb",
+        "cumin",
+        "salt",
+        "butter"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 38,
+      "estimatedCarbsGrams": 2,
+      "estimatedFatGrams": 36,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "roast lamb",
+        "mechoui",
+        "spit roasted meat"
+      ],
+      "notes": "Celebration dish; fat content depends on cut."
+    },
+    {
+      "id": "ma_briouats",
+      "name": "Briouats",
+      "aliases": [
+        "Moroccan Pastry Triangles"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "phyllo",
+        "minced meat or almond",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 24,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "briouats",
+        "stuffed triangles",
+        "moroccan pastries"
+      ],
+      "notes": "Deep-fried; filling type changes macros."
+    },
+    {
+      "id": "ma_khobz",
+      "name": "Khobz",
+      "aliases": [
+        "Moroccan Bread"
+      ],
+      "category": "bread",
+      "commonIngredients": [
+        "flour",
+        "semolina",
+        "yeast",
+        "salt"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 260,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 50,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "khobz",
+        "moroccan round bread",
+        "flat loaf"
+      ],
+      "notes": "Standard bread portion for tagine meals."
+    },
+    {
+      "id": "ma_bessara",
+      "name": "Bessara",
+      "aliases": [
+        "Fava Bean Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "fava beans",
+        "olive oil",
+        "cumin",
+        "paprika",
+        "garlic"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "bessara",
+        "broad bean soup",
+        "moroccan fava soup"
+      ],
+      "notes": "Olive oil drizzle on top adds fat."
+    },
+    {
+      "id": "ma_taktouka",
+      "name": "Taktouka",
+      "aliases": [
+        "Moroccan Pepper Salad"
+      ],
+      "category": "salad",
+      "commonIngredients": [
+        "roasted peppers",
+        "tomato",
+        "garlic",
+        "olive oil",
+        "paprika"
+      ],
+      "defaultServingGrams": 180,
+      "estimatedCalories": 120,
+      "estimatedProteinGrams": 2,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "taktouka",
+        "pepper tomato salad",
+        "moroccan salad"
+      ],
+      "notes": "Side dish; oil amount varies."
+    },
+    {
+      "id": "ma_rfissa",
+      "name": "Rfissa",
+      "aliases": [
+        "Chicken and Lentil Trid"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "chicken",
+        "lentils",
+        "fenugreek",
+        "msemen bread",
+        "onion"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 560,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "rfissa",
+        "trid dish",
+        "fenugreek chicken"
+      ],
+      "notes": "Traditional dish; bread soaked in sauce adds carbs."
+    },
+    {
+      "id": "ma_msemen",
+      "name": "Msemen",
+      "aliases": [
+        "Moroccan Square Pancake"
+      ],
+      "category": "flatbread",
+      "commonIngredients": [
+        "flour",
+        "semolina",
+        "butter",
+        "oil"
+      ],
+      "defaultServingGrams": 120,
+      "estimatedCalories": 300,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 36,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "msemen",
+        "moroccan layered bread",
+        "square pancake"
+      ],
+      "notes": "Rich breakfast bread; often with honey."
+    },
+    {
+      "id": "ma_baghir",
+      "name": "Baghrir",
+      "aliases": [
+        "Moroccan Semolina Pancakes"
+      ],
+      "category": "breakfast",
+      "commonIngredients": [
+        "semolina",
+        "flour",
+        "yeast",
+        "honey",
+        "butter"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "baghrir",
+        "thousand hole pancakes",
+        "moroccan pancakes"
+      ],
+      "notes": "Honey and butter toppings add significant calories."
+    },
+    {
+      "id": "ma_kefta_tagine",
+      "name": "Kefta Tagine",
+      "aliases": [
+        "Meatball Tagine"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "ground beef",
+        "tomato",
+        "egg",
+        "spices",
+        "olive oil"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 460,
+      "estimatedProteinGrams": 30,
+      "estimatedCarbsGrams": 16,
+      "estimatedFatGrams": 30,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "kefta tagine",
+        "meatball stew",
+        "eggs in tagine"
+      ],
+      "notes": "Eggs poached on top; portion sizes vary."
+    },
+    {
+      "id": "ma_sardine_chermoula",
+      "name": "Sardine Chermoula",
+      "aliases": [
+        "Grilled Sardines with Chermoula"
+      ],
+      "category": "fish dish",
+      "commonIngredients": [
+        "sardines",
+        "cilantro",
+        "garlic",
+        "lemon",
+        "olive oil"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 4,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "chermoula sardines",
+        "grilled sardines",
+        "moroccan fish"
+      ],
+      "notes": "Coastal favorite; grilling vs frying changes fat."
+    },
+    {
+      "id": "ma_tanjia",
+      "name": "Tanjia",
+      "aliases": [
+        "Marrakech Slow-Cooked Meat"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "beef",
+        "preserved lemon",
+        "saffron",
+        "garlic",
+        "oil"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 38,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 36,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "tanjia",
+        "marrakech meat",
+        "clay pot beef"
+      ],
+      "notes": "Slow-cooked in urn; rich and fatty."
+    },
+    {
+      "id": "ma_seffa",
+      "name": "Seffa",
+      "aliases": [
+        "Sweet Couscous with Almonds"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "couscous",
+        "sugar",
+        "butter",
+        "almonds",
+        "cinnamon"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "seffa",
+        "sweet couscous",
+        "moroccan dessert couscous"
+      ],
+      "notes": "Festive sweet dish; butter and sugar dense."
+    },
+    {
+      "id": "ma_moroccan_salad",
+      "name": "Moroccan Mixed Salad",
+      "aliases": [
+        "Salade Marocaine"
+      ],
+      "category": "salad",
+      "commonIngredients": [
+        "tomato",
+        "cucumber",
+        "onion",
+        "lettuce",
+        "olive oil"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 100,
+      "estimatedProteinGrams": 2,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 6,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "moroccan salad",
+        "fresh salad plate",
+        "tomato cucumber salad"
+      ],
+      "notes": "Light starter before tagine meals."
+    },
+    {
+      "id": "ma_snail_broth",
+      "name": "Babbouche",
+      "aliases": [
+        "Moroccan Snail Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "snails",
+        "broth",
+        "spices",
+        " herbs"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 180,
+      "estimatedProteinGrams": 22,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 6,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "babbouche",
+        "snail soup",
+        "moroccan street soup"
+      ],
+      "notes": "Street food specialty; broth composition varies."
+    },
+    {
+      "id": "ma_chebakia",
+      "name": "Chebakia",
+      "aliases": [
+        "Moroccan Honey Pastries"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "flour",
+        "sesame",
+        "honey",
+        "rose water",
+        "oil"
+      ],
+      "defaultServingGrams": 80,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "chebakia",
+        "honey cookies",
+        "ramadan sweet"
+      ],
+      "notes": "Ramadan treat; very calorie-dense per piece."
+    },
+    {
+      "id": "ma_lentil_tagine",
+      "name": "Lentil Tagine",
+      "aliases": [
+        "Vegetable Lentil Tagine"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "lentils",
+        "carrot",
+        "potato",
+        "tomato",
+        "olive oil",
+        "spices"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "vegetable tagine",
+        "lentil stew",
+        "vegan tagine"
+      ],
+      "notes": "Meatless version; still oil-rich."
+    },
+    {
+      "id": "ma_chicken_couscous",
+      "name": "Chicken Couscous",
+      "aliases": [
+        "Couscous with Chicken"
+      ],
+      "category": "grain dish",
+      "commonIngredients": [
+        "couscous",
+        "chicken",
+        "vegetables",
+        "chickpeas",
+        "broth"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 580,
+      "estimatedProteinGrams": 36,
+      "estimatedCarbsGrams": 68,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "chicken couscous",
+        "couscous royale light"
+      ],
+      "notes": "Standard family portion estimate."
+    },
+    {
+      "id": "ma_moroccan_tea",
+      "name": "Atay",
+      "aliases": [
+        "Moroccan Mint Tea"
+      ],
+      "category": "beverage",
+      "commonIngredients": [
+        "green tea",
+        "mint",
+        "sugar"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 80,
+      "estimatedProteinGrams": 0,
+      "estimatedCarbsGrams": 20,
+      "estimatedFatGrams": 0,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "atay",
+        "mint tea",
+        "moroccan tea"
+      ],
+      "notes": "Very sweet traditional preparation; sugar dominates calories."
+    },
+    {
+      "id": "ma_stuffed_vegetables",
+      "name": "Dolma",
+      "aliases": [
+        "Stuffed Vegetables",
+        "Moroccan Dolma"
+      ],
+      "category": "stuffed dish",
+      "commonIngredients": [
+        "zucchini",
+        "peppers",
+        "rice",
+        "minced meat",
+        "herbs"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 36,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "stuffed vegetables",
+        "dolma",
+        "mahshi style"
+      ],
+      "notes": "Home recipes vary in rice and meat ratio."
+    },
+    {
+      "id": "ma_amlou",
+      "name": "Amlou",
+      "aliases": [
+        "Almond and Argan Dip"
+      ],
+      "category": "dip",
+      "commonIngredients": [
+        "almonds",
+        "argan oil",
+        "honey"
+      ],
+      "defaultServingGrams": 60,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "amlou",
+        "argan dip",
+        "moroccan spread"
+      ],
+      "notes": "Very calorie-dense; small spoonful serving assumed."
+    },
+    {
+      "id": "ma_brochettes",
+      "name": "Brochettes",
+      "aliases": [
+        "Moroccan Meat Skewers"
+      ],
+      "category": "grilled meat",
+      "commonIngredients": [
+        "lamb or beef",
+        "spices",
+        "onion",
+        "oil"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 4,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "brochettes",
+        "meat skewers",
+        "grilled kefta sticks"
+      ],
+      "notes": "Street grill; fat from lamb increases calories."
+    },
+    {
+      "id": "ma_fish_tagine",
+      "name": "Fish Tagine",
+      "aliases": [
+        "Chermoula Fish Tagine"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "white fish",
+        "chermoula",
+        "tomato",
+        "olive oil",
+        "olives"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "fish tagine",
+        "chermoula fish",
+        "coastal tagine"
+      ],
+      "notes": "Coastal dish; oil and olive additions vary."
+    },
+    {
+      "id": "ma_sellou",
+      "name": "Sellou",
+      "aliases": [
+        "Toasted Flour and Almond Sweet"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "flour",
+        "almonds",
+        "sesame",
+        "honey",
+        "butter"
+      ],
+      "defaultServingGrams": 80,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "sellou",
+        "sfouf",
+        "ramadan energy mix"
+      ],
+      "notes": "Ramadan energy food; extremely dense per gram."
+    },
+    {
+      "id": "ma_harcha",
+      "name": "Harcha",
+      "aliases": [
+        "Moroccan Semolina Pan Bread"
+      ],
+      "category": "bread",
+      "commonIngredients": [
+        "semolina",
+        "butter",
+        "milk",
+        "baking powder"
+      ],
+      "defaultServingGrams": 120,
+      "estimatedCalories": 300,
+      "estimatedProteinGrams": 7,
+      "estimatedCarbsGrams": 36,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "harcha",
+        "semolina bread",
+        "moroccan pan bread"
+      ],
+      "notes": "Pan-fried semolina bread; butter-rich."
+    },
+    {
+      "id": "ma_lamb_prune_tagine",
+      "name": "Lamb and Prune Tagine",
+      "aliases": [
+        "Sweet Lamb Tagine"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "lamb",
+        "prunes",
+        "almonds",
+        "honey",
+        "spices",
+        "onion"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "prune tagine",
+        "sweet lamb tagine",
+        "dried fruit tagine"
+      ],
+      "notes": "Sweet-savory tagine; sugar from prunes and honey."
+    }
+  ]
+}

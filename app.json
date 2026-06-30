@@ -6,6 +6,17 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "scheme": "nutrilens",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "NutriLens needs access to your photos to analyze meals.",
+          "cameraPermission": "NutriLens needs camera access to scan your food."
+        }
+      ]
+    ],
     "ios": {
       "supportsTablet": true
     },

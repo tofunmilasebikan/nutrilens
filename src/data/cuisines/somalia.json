@@ -1,0 +1,815 @@
+{
+  "country": "Somalia",
+  "isoCode": "SO",
+  "cuisineRegion": "Horn of Africa",
+  "dishes": [
+    {
+      "id": "so_bariis_iskukaris",
+      "name": "Bariis Iskukaris",
+      "aliases": [
+        "Somali Rice",
+        "Spiced Rice with Meat"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "basmati rice",
+        "lamb or goat",
+        "onion",
+        "xawaash spice",
+        "raisins",
+        "oil"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 620,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 72,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "bariis",
+        "somali rice",
+        "spiced rice plate",
+        "iskukaris"
+      ],
+      "notes": "National dish; meat and oil amounts vary by household."
+    },
+    {
+      "id": "so_sambusa",
+      "name": "Sambusa",
+      "aliases": [
+        "Somali Samosa"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "flour pastry",
+        "minced meat",
+        "onion",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 120,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "sambusa",
+        "somali samosa",
+        "meat pastry triangle"
+      ],
+      "notes": "Street portions often include multiple pieces."
+    },
+    {
+      "id": "so_maraq",
+      "name": "Maraq",
+      "aliases": [
+        "Somali Stew",
+        "Somali Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "meat",
+        "vegetables",
+        "onion",
+        "spices",
+        "broth"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 30,
+      "estimatedCarbsGrams": 12,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "maraq",
+        "somali stew",
+        "light meat soup"
+      ],
+      "notes": "Can be light soup or richer stew depending on preparation."
+    },
+    {
+      "id": "so_canjeero",
+      "name": "Canjeero",
+      "aliases": [
+        "Anjero",
+        "Laxoox",
+        "Somali Pancake"
+      ],
+      "category": "flatbread",
+      "commonIngredients": [
+        "sorghum or corn flour",
+        "yeast",
+        "water"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 220,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 44,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "canjeero",
+        "injera-like pancake",
+        "somali flatbread"
+      ],
+      "notes": "Often eaten with stew or honey; add toppings separately."
+    },
+    {
+      "id": "so_suqaar",
+      "name": "Suqaar",
+      "aliases": [
+        "Somali Suqaar",
+        "Diced Meat Stir Fry"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "beef or goat",
+        "onion",
+        "bell pepper",
+        "xawaash",
+        "oil"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "diced meat",
+        "suqaar",
+        "somali stir fry"
+      ],
+      "notes": "Quick-cooked meat dish; often served with rice or bread."
+    },
+    {
+      "id": "so_baasto",
+      "name": "Baasto",
+      "aliases": [
+        "Somali Pasta",
+        "Baasto Suqaar"
+      ],
+      "category": "pasta dish",
+      "commonIngredients": [
+        "pasta",
+        "tomato sauce",
+        "meat",
+        "xawaash",
+        "vegetables"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 580,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 68,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "somali pasta",
+        "baasto",
+        "spaghetti with suqaar"
+      ],
+      "notes": "Somali-Italian fusion dish popular nationwide."
+    },
+    {
+      "id": "so_malawah",
+      "name": "Malawah",
+      "aliases": [
+        "Somali Layered Flatbread"
+      ],
+      "category": "flatbread",
+      "commonIngredients": [
+        "flour",
+        "butter",
+        "oil",
+        "water"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 7,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "malawah",
+        "layered bread",
+        "somali paratha"
+      ],
+      "notes": "Butter-rich bread; serving size affects calories."
+    },
+    {
+      "id": "so_cambuulo",
+      "name": "Cambuulo",
+      "aliases": [
+        "Adzuki Beans and Rice",
+        "Cambuulo iyo Bariis"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "adzuki beans",
+        "rice",
+        "sugar",
+        "oil"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 82,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "cambuulo",
+        "beans and rice",
+        "somali beans"
+      ],
+      "notes": "Sweet-savory combination; sugar optional in some regions."
+    },
+    {
+      "id": "so_muufo",
+      "name": "Muufo",
+      "aliases": [
+        "Somali Cornbread"
+      ],
+      "category": "flatbread",
+      "commonIngredients": [
+        "corn flour",
+        "water",
+        "salt"
+      ],
+      "defaultServingGrams": 180,
+      "estimatedCalories": 200,
+      "estimatedProteinGrams": 5,
+      "estimatedCarbsGrams": 40,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "muufo",
+        "corn flatbread",
+        "somali bread"
+      ],
+      "notes": "Usually paired with maraq or tea."
+    },
+    {
+      "id": "so_hilib_ari",
+      "name": "Hilib Ari",
+      "aliases": [
+        "Goat Meat Stew"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "goat meat",
+        "onion",
+        "tomato",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 460,
+      "estimatedProteinGrams": 38,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "goat stew",
+        "hilib ari",
+        "somali goat"
+      ],
+      "notes": "Common protein dish; fat trimmed amounts vary."
+    },
+    {
+      "id": "so_xalwo",
+      "name": "Xalwo",
+      "aliases": [
+        "Somali Halwa",
+        "Halwo"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "sugar",
+        "ghee",
+        "cornstarch",
+        "cardamom",
+        "nuts"
+      ],
+      "defaultServingGrams": 80,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 2,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "xalwo",
+        "somali halwa",
+        "sweet gelatin"
+      ],
+      "notes": "Dense celebratory sweet; small portions are calorie-rich."
+    },
+    {
+      "id": "so_sabaayad",
+      "name": "Sabaayad",
+      "aliases": [
+        "Somali Flatbread",
+        "Chapati-style Bread"
+      ],
+      "category": "flatbread",
+      "commonIngredients": [
+        "flour",
+        "oil",
+        "water",
+        "salt"
+      ],
+      "defaultServingGrams": 120,
+      "estimatedCalories": 260,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 36,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "sabaayad",
+        "somali chapati",
+        "fried flatbread"
+      ],
+      "notes": "Similar to chapati; oil content varies."
+    },
+    {
+      "id": "so_bariis_hilib",
+      "name": "Bariis iyo Hilib",
+      "aliases": [
+        "Rice and Meat"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "lamb",
+        "onion",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 600,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 70,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "rice and meat",
+        "bariis hilib",
+        "somali plate"
+      ],
+      "notes": "Everyday combination plate."
+    },
+    {
+      "id": "so_shaah",
+      "name": "Shaah",
+      "aliases": [
+        "Somali Tea",
+        "Spiced Tea with Milk"
+      ],
+      "category": "beverage",
+      "commonIngredients": [
+        "black tea",
+        "cardamom",
+        "cinnamon",
+        "sugar",
+        "milk"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 120,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 4,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "somali tea",
+        "shaah",
+        "spiced milk tea"
+      ],
+      "notes": "Sugar and milk amounts strongly affect calories."
+    },
+    {
+      "id": "so_buskut",
+      "name": "Buskut",
+      "aliases": [
+        "Somali Biscuits"
+      ],
+      "category": "baked snack",
+      "commonIngredients": [
+        "flour",
+        "sugar",
+        "butter",
+        "cardamom"
+      ],
+      "defaultServingGrams": 60,
+      "estimatedCalories": 240,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "somali biscuits",
+        "buskut",
+        "cardamom cookies"
+      ],
+      "notes": "Tea-time snack; portion usually small."
+    },
+    {
+      "id": "so_ful",
+      "name": "Ful",
+      "aliases": [
+        "Somali Fava Bean Stew"
+      ],
+      "category": "legume dish",
+      "commonIngredients": [
+        "fava beans",
+        "tomato",
+        "onion",
+        "oil",
+        "spices"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "ful",
+        "fava stew",
+        "bean breakfast"
+      ],
+      "notes": "Breakfast dish; oil drizzle increases fat."
+    },
+    {
+      "id": "so_kebab",
+      "name": "Somali Kebab",
+      "aliases": [
+        "Grilled Meat Skewers"
+      ],
+      "category": "grilled meat",
+      "commonIngredients": [
+        "beef or lamb",
+        "onion",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 36,
+      "estimatedCarbsGrams": 4,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "meat skewers",
+        "somali kebab",
+        "grilled kebab"
+      ],
+      "notes": "Street food; marinade oil affects totals."
+    },
+    {
+      "id": "so_somali_salad",
+      "name": "Somali Salad",
+      "aliases": [
+        "Fresh Tomato and Onion Salad"
+      ],
+      "category": "salad",
+      "commonIngredients": [
+        "tomato",
+        "onion",
+        "cucumber",
+        "lemon",
+        "green chili"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 60,
+      "estimatedProteinGrams": 2,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "fresh salad",
+        "somali side salad",
+        "tomato onion salad"
+      ],
+      "notes": "Light accompaniment; dressing usually minimal."
+    },
+    {
+      "id": "so_bariis_bulbul",
+      "name": "Bariis Bulbul",
+      "aliases": [
+        "Somali Bulbul Rice"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "tomato",
+        "onion",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 78,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "bulbul rice",
+        "tomato rice",
+        "bariis bulbul"
+      ],
+      "notes": "Tomato-forward rice dish; simpler than iskukaris."
+    },
+    {
+      "id": "so_maraq_digaag",
+      "name": "Maraq Digaag",
+      "aliases": [
+        "Somali Chicken Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "chicken",
+        "onion",
+        "carrot",
+        "potato",
+        "spices"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "chicken soup",
+        "digaag maraq",
+        "somali chicken stew"
+      ],
+      "notes": "Home-style soup; vegetable mix varies."
+    },
+    {
+      "id": "so_hilib_geel",
+      "name": "Hilib Geel",
+      "aliases": [
+        "Camel Meat Stew"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "camel meat",
+        "onion",
+        "spices",
+        "tomato",
+        "oil"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 400,
+      "estimatedProteinGrams": 42,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "camel meat",
+        "hilib geel",
+        "somali camel stew"
+      ],
+      "notes": "Less common; preparation varies by region."
+    },
+    {
+      "id": "so_kaluun",
+      "name": "Kaluun",
+      "aliases": [
+        "Somali Fish Stew"
+      ],
+      "category": "fish dish",
+      "commonIngredients": [
+        "fish",
+        "tomato",
+        "onion",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "fish stew",
+        "kaluun",
+        "somali fish"
+      ],
+      "notes": "Coastal staple; frying vs stewing changes fat content."
+    },
+    {
+      "id": "so_rooti",
+      "name": "Rooti",
+      "aliases": [
+        "Somali Bread Loaf"
+      ],
+      "category": "bread",
+      "commonIngredients": [
+        "flour",
+        "yeast",
+        "water",
+        "salt"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 260,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 3,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "somali bread",
+        "rooti",
+        "white loaf"
+      ],
+      "notes": "Standard bread slice estimate."
+    },
+    {
+      "id": "so_bariis_maraq",
+      "name": "Bariis Maraq",
+      "aliases": [
+        "Rice with Soup"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "rice",
+        "maraq soup",
+        "meat"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 540,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 68,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "rice and soup",
+        "bariis maraq",
+        "somali combo"
+      ],
+      "notes": "Complete meal with rice soaked in light stew."
+    },
+    {
+      "id": "so_baasto_suqaar",
+      "name": "Baasto Suqaar",
+      "aliases": [
+        "Pasta with Suqaar"
+      ],
+      "category": "pasta dish",
+      "commonIngredients": [
+        "pasta",
+        "suqaar meat",
+        "peppers",
+        "onion",
+        "spices"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 560,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 64,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "pasta suqaar",
+        "baasto suqaar",
+        "somali pasta plate"
+      ],
+      "notes": "Popular café and home dish."
+    },
+    {
+      "id": "so_malawax",
+      "name": "Malawax",
+      "aliases": [
+        "Sweet Somali Crepe"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "flour",
+        "egg",
+        "milk",
+        "sugar",
+        "oil"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 36,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "malawax",
+        "somali crepe",
+        "sweet pancake"
+      ],
+      "notes": "Breakfast or dessert; honey topping adds sugar."
+    },
+    {
+      "id": "so_hilib_lo",
+      "name": "Hilib Lo",
+      "aliases": [
+        "Somali Beef Stew"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "beef",
+        "onion",
+        "tomato",
+        "xawaash",
+        "oil"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 440,
+      "estimatedProteinGrams": 36,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "beef stew",
+        "hilib lo",
+        "somali beef"
+      ],
+      "notes": "Everyday beef preparation."
+    },
+    {
+      "id": "so_bajiya",
+      "name": "Bajiya",
+      "aliases": [
+        "Somali Fritters"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "flour",
+        "lentils",
+        "onion",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 260,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 30,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "bajiya",
+        "somali fritters",
+        "lentil fritters"
+      ],
+      "notes": "Similar to bhajia; street snack portions vary."
+    },
+    {
+      "id": "so_dooro_waa",
+      "name": "Dooro Waa",
+      "aliases": [
+        "Somali Chicken and Rice"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "chicken",
+        "onion",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 580,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 68,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "chicken rice",
+        "dooro waa",
+        "somali chicken plate"
+      ],
+      "notes": "Family meal; skin-on chicken increases fat."
+    },
+    {
+      "id": "so_malawah_honey",
+      "name": "Malawah with Honey",
+      "aliases": [
+        "Sweet Malawah Breakfast"
+      ],
+      "category": "breakfast",
+      "commonIngredients": [
+        "malawah bread",
+        "honey",
+        "butter"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 400,
+      "estimatedProteinGrams": 7,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "honey bread",
+        "sweet malawah",
+        "breakfast bread"
+      ],
+      "notes": "Weekend breakfast treat; honey portion varies."
+    }
+  ]
+}

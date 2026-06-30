@@ -1,0 +1,818 @@
+{
+  "country": "Nigeria",
+  "isoCode": "NG",
+  "cuisineRegion": "West Africa",
+  "dishes": [
+    {
+      "id": "ng_jollof_rice",
+      "name": "Jollof Rice",
+      "aliases": [
+        "Nigerian Jollof",
+        "Party Jollof"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "tomato stew",
+        "pepper",
+        "onion",
+        "vegetable oil",
+        "seasoning"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 650,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 90,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "red rice",
+        "party rice",
+        "tomato rice",
+        "West African rice"
+      ],
+      "notes": "Calories vary based on oil amount, meat/fish/chicken side, and portion size."
+    },
+    {
+      "id": "ng_pounded_yam",
+      "name": "Pounded Yam",
+      "aliases": [
+        "Poundo",
+        "Iyan",
+        "Yam Fufu"
+      ],
+      "category": "starch",
+      "commonIngredients": [
+        "yam",
+        "water"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 88,
+      "estimatedFatGrams": 1,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "white fufu",
+        "pounded yam mound",
+        "yam swallow"
+      ],
+      "notes": "Portion size strongly affects calories; often served with soup."
+    },
+    {
+      "id": "ng_egusi_soup",
+      "name": "Egusi Soup",
+      "aliases": [
+        "Melon Seed Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "ground melon seeds",
+        "leafy greens",
+        "palm oil",
+        "stockfish",
+        "meat",
+        "pepper"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 38,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "green soup",
+        "melon seed stew",
+        "egusi"
+      ],
+      "notes": "Highly variable depending on meat, fish, and oil content."
+    },
+    {
+      "id": "ng_pepper_soup",
+      "name": "Pepper Soup",
+      "aliases": [
+        "Nigerian Pepper Soup",
+        "Point and Kill"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "meat or fish",
+        "pepper soup spice",
+        "onion",
+        "scent leaf",
+        "ginger"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "spicy broth",
+        "pepper soup bowl",
+        "light soup"
+      ],
+      "notes": "Calories depend on protein choice: fish, goat, or chicken."
+    },
+    {
+      "id": "ng_suya",
+      "name": "Suya",
+      "aliases": [
+        "Nigerian Suya",
+        "Spiced Meat Skewers"
+      ],
+      "category": "grilled meat",
+      "commonIngredients": [
+        "beef",
+        "suya spice",
+        "onion",
+        "vegetable oil"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 36,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "meat skewers",
+        "spicy grilled beef",
+        "suya sticks"
+      ],
+      "notes": "Street portions vary; peanut-based spice adds fat."
+    },
+    {
+      "id": "ng_akara",
+      "name": "Akara",
+      "aliases": [
+        "Bean Cakes",
+        "Nigerian Bean Fritters"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "black-eyed peas",
+        "onion",
+        "pepper",
+        "vegetable oil"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "bean fritters",
+        "fried bean cakes",
+        "akara balls"
+      ],
+      "notes": "Oil absorption affects final calorie count."
+    },
+    {
+      "id": "ng_moi_moi",
+      "name": "Moi Moi",
+      "aliases": [
+        "Moin Moin",
+        "Steamed Bean Pudding"
+      ],
+      "category": "steamed dish",
+      "commonIngredients": [
+        "black-eyed peas",
+        "pepper",
+        "onion",
+        "egg",
+        "oil"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "steamed bean loaf",
+        "bean pudding",
+        "moi moi wrap"
+      ],
+      "notes": "Eggs and fish additions increase protein and calories."
+    },
+    {
+      "id": "ng_efo_riro",
+      "name": "Efo Riro",
+      "aliases": [
+        "Spinach Stew",
+        "Nigerian Vegetable Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "spinach",
+        "palm oil",
+        "pepper",
+        "onion",
+        "assorted meat",
+        "stockfish"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 14,
+      "estimatedFatGrams": 36,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "green vegetable stew",
+        "efo",
+        "leafy stew"
+      ],
+      "notes": "Oil and protein mix vary widely by household recipe."
+    },
+    {
+      "id": "ng_afang_soup",
+      "name": "Afang Soup",
+      "aliases": [
+        "Okazi Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "afang leaves",
+        "waterleaf",
+        "palm oil",
+        "periwinkle",
+        "meat",
+        "fish"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 540,
+      "estimatedProteinGrams": 30,
+      "estimatedCarbsGrams": 16,
+      "estimatedFatGrams": 40,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "dual leaf soup",
+        "afang",
+        "Cross River soup"
+      ],
+      "notes": "Rich soup; calories depend on seafood and palm oil."
+    },
+    {
+      "id": "ng_bitterleaf_soup",
+      "name": "Bitterleaf Soup",
+      "aliases": [
+        "Ofe Onugbu"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "bitterleaf",
+        "cocoyam paste",
+        "palm oil",
+        "assorted meat",
+        "stockfish"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 500,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 20,
+      "estimatedFatGrams": 34,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "onugbu soup",
+        "bitter leaf stew"
+      ],
+      "notes": "Traditional Igbo soup; cocoyam thickener adds carbs."
+    },
+    {
+      "id": "ng_fried_rice",
+      "name": "Nigerian Fried Rice",
+      "aliases": [
+        "Party Fried Rice"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "mixed vegetables",
+        "liver",
+        "curry",
+        "vegetable oil"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 580,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 78,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "yellow fried rice",
+        "party rice",
+        "Nigerian fried rice"
+      ],
+      "notes": "Often served with coleslaw and chicken at events."
+    },
+    {
+      "id": "ng_ofada_rice",
+      "name": "Ofada Rice and Ayamase",
+      "aliases": [
+        "Ofada Rice",
+        "Designer Stew Rice"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "ofada rice",
+        "green pepper sauce",
+        "palm oil",
+        "assorted meat",
+        "locust beans"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 620,
+      "estimatedProteinGrams": 22,
+      "estimatedCarbsGrams": 72,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "local rice",
+        "ayamase stew",
+        "ofada plate"
+      ],
+      "notes": "Local rice and palm-oil stew make portions hard to standardize."
+    },
+    {
+      "id": "ng_chin_chin",
+      "name": "Chin Chin",
+      "aliases": [
+        "Nigerian Chin Chin"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "flour",
+        "sugar",
+        "butter",
+        "milk",
+        "nutmeg",
+        "oil"
+      ],
+      "defaultServingGrams": 80,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "crunchy snack",
+        "fried dough cubes",
+        "chin chin"
+      ],
+      "notes": "Small serving; calories dense due to frying and sugar."
+    },
+    {
+      "id": "ng_puff_puff",
+      "name": "Puff Puff",
+      "aliases": [
+        "Nigerian Puff Puff"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "flour",
+        "yeast",
+        "sugar",
+        "vegetable oil"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 5,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "fried dough balls",
+        "puff puff",
+        "sweet fritters"
+      ],
+      "notes": "Street portions often larger than estimated serving."
+    },
+    {
+      "id": "ng_boli",
+      "name": "Boli",
+      "aliases": [
+        "Roasted Plantain",
+        "Boli and Groundnut"
+      ],
+      "category": "street food",
+      "commonIngredients": [
+        "plantain",
+        "groundnut",
+        "palm oil"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "roasted plantain",
+        "boli",
+        "plantain snack"
+      ],
+      "notes": "Often paired with groundnut or pepper sauce."
+    },
+    {
+      "id": "ng_nkwobi",
+      "name": "Nkwobi",
+      "aliases": [
+        "Spicy Cow Foot"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "cow foot",
+        "palm oil",
+        "utazi",
+        "crayfish",
+        "pepper",
+        "potash"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 450,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 34,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "cow foot delicacy",
+        "nkwobi bowl",
+        "spicy meat"
+      ],
+      "notes": "Special occasion dish; rich in palm oil."
+    },
+    {
+      "id": "ng_isi_ewu",
+      "name": "Isi Ewu",
+      "aliases": [
+        "Spicy Goat Head"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "goat head",
+        "palm oil",
+        "utazi",
+        "crayfish",
+        "pepper"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 38,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 38,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "goat head pepper soup",
+        "isi ewu",
+        "spicy goat"
+      ],
+      "notes": "Traditional Igbo dish; high fat from palm oil."
+    },
+    {
+      "id": "ng_abacha",
+      "name": "Abacha",
+      "aliases": [
+        "African Salad",
+        "Abacha and Ukpaka"
+      ],
+      "category": "salad",
+      "commonIngredients": [
+        "cassava flakes",
+        "palm oil",
+        "ukpaka",
+        "fish",
+        "crayfish",
+        "pepper"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "cassava salad",
+        "abacha",
+        "African salad"
+      ],
+      "notes": "Oil and fish toppings vary by vendor."
+    },
+    {
+      "id": "ng_ogbono_soup",
+      "name": "Ogbono Soup",
+      "aliases": [
+        "Draw Soup",
+        "Ogbono Draw Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "ogbono seeds",
+        "palm oil",
+        "meat",
+        "fish",
+        "leafy greens"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 490,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 36,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "draw soup",
+        "ogbono",
+        "slippery soup"
+      ],
+      "notes": "Served with swallow; soup calories separate from starch."
+    },
+    {
+      "id": "ng_ewedu_amala",
+      "name": "Ewedu and Amala",
+      "aliases": [
+        "Amala and Ewedu"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "yam flour",
+        "ewedu leaves",
+        "palm oil",
+        "assorted meat stew"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 560,
+      "estimatedProteinGrams": 24,
+      "estimatedCarbsGrams": 82,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "dark swallow",
+        "amala",
+        "ewedu soup"
+      ],
+      "notes": "Complete meal estimate including small stew portion."
+    },
+    {
+      "id": "ng_tuwo_shinkafa",
+      "name": "Tuwo Shinkafa",
+      "aliases": [
+        "Tuwo",
+        "Rice Fufu"
+      ],
+      "category": "starch",
+      "commonIngredients": [
+        "short-grain rice",
+        "water"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 7,
+      "estimatedCarbsGrams": 76,
+      "estimatedFatGrams": 1,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "rice fufu",
+        "tuwo mound",
+        "Northern Nigerian swallow"
+      ],
+      "notes": "Usually paired with soup; add soup calories separately."
+    },
+    {
+      "id": "ng_semovita_egusi",
+      "name": "Semovita and Egusi",
+      "aliases": [
+        "Semolina Swallow with Egusi"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "semolina",
+        "egusi soup",
+        "meat",
+        "fish"
+      ],
+      "defaultServingGrams": 550,
+      "estimatedCalories": 680,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 78,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "semovita",
+        "swallow and soup"
+      ],
+      "notes": "Combined plate estimate; home portions vary."
+    },
+    {
+      "id": "ng_dundun",
+      "name": "Dundun",
+      "aliases": [
+        "Fried Yam",
+        "Dun Dun"
+      ],
+      "category": "fried side",
+      "commonIngredients": [
+        "yam",
+        "vegetable oil",
+        "salt"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "fried yam chips",
+        "dundun",
+        "yam fries"
+      ],
+      "notes": "Deep-fried; oil content affects calories significantly."
+    },
+    {
+      "id": "ng_asun",
+      "name": "Asun",
+      "aliases": [
+        "Spicy Roast Goat"
+      ],
+      "category": "grilled meat",
+      "commonIngredients": [
+        "goat meat",
+        "pepper",
+        "onion",
+        "bell pepper",
+        "spices"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "pepper goat",
+        "asun",
+        "spicy grilled goat"
+      ],
+      "notes": "Popular party food; portion sizes vary at events."
+    },
+    {
+      "id": "ng_plantain_porridge",
+      "name": "Plantain Porridge",
+      "aliases": [
+        "Plantain Pottage"
+      ],
+      "category": "one-pot meal",
+      "commonIngredients": [
+        "plantain",
+        "palm oil",
+        "pepper",
+        "fish",
+        "vegetables"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 62,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "unripe plantain pot",
+        "plantain porridge"
+      ],
+      "notes": "One-pot dish; fish or meat additions change macros."
+    },
+    {
+      "id": "ng_coconut_rice",
+      "name": "Coconut Rice",
+      "aliases": [
+        "Nigerian Coconut Rice"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "coconut milk",
+        "pepper",
+        "seasoning",
+        "vegetables"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 560,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 78,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "coconut rice",
+        "white aromatic rice"
+      ],
+      "notes": "Coconut milk increases fat compared to plain rice."
+    },
+    {
+      "id": "ng_yam_porridge",
+      "name": "Yam Porridge",
+      "aliases": [
+        "Asaro",
+        "Yam Pottage"
+      ],
+      "category": "one-pot meal",
+      "commonIngredients": [
+        "yam",
+        "palm oil",
+        "pepper",
+        "leafy greens",
+        "crayfish"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 440,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "mashed yam pot",
+        "asaro",
+        "yam porridge"
+      ],
+      "notes": "Comfort dish; oil and protein vary by recipe."
+    },
+    {
+      "id": "ng_fish_pepper_soup",
+      "name": "Fish Pepper Soup",
+      "aliases": [
+        "Fresh Fish Pepper Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "fresh fish",
+        "pepper soup spice",
+        "onion",
+        "scent leaf"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 260,
+      "estimatedProteinGrams": 30,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "light fish broth",
+        "point and kill fish"
+      ],
+      "notes": "Lower calorie than meat pepper soup versions."
+    },
+    {
+      "id": "ng_chicken_stew_rice",
+      "name": "Chicken Stew with Rice",
+      "aliases": [
+        "Nigerian Chicken Stew Plate"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "rice",
+        "tomato stew",
+        "chicken",
+        "vegetable oil"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 640,
+      "estimatedProteinGrams": 36,
+      "estimatedCarbsGrams": 72,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "rice and stew",
+        "chicken plate",
+        "tomato stew rice"
+      ],
+      "notes": "Everyday home meal; stew oil content varies."
+    },
+    {
+      "id": "ng_garri_groundnut",
+      "name": "Garri with Groundnut",
+      "aliases": [
+        "Garri Soakings",
+        "Garri and Peanuts"
+      ],
+      "category": "snack",
+      "commonIngredients": [
+        "cassava flakes",
+        "groundnut",
+        "sugar",
+        "water or milk"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "garri soakings",
+        "cassava flakes snack",
+        "garri"
+      ],
+      "notes": "Milk or sugar additions can raise calories quickly."
+    }
+  ]
+}

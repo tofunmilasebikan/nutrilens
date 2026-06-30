@@ -1,0 +1,788 @@
+{
+  "country": "Ethiopia",
+  "isoCode": "ET",
+  "cuisineRegion": "Horn of Africa",
+  "dishes": [
+    {
+      "id": "et_injera",
+      "name": "Injera",
+      "aliases": [
+        "Ethiopian Flatbread"
+      ],
+      "category": "flatbread",
+      "commonIngredients": [
+        "teff flour",
+        "water",
+        "fermentation starter"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 220,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 44,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "injera",
+        "spongy flatbread",
+        "teff crepe",
+        "gray flatbread"
+      ],
+      "notes": "Base for wats; usually 2-3 pieces per meal."
+    },
+    {
+      "id": "et_doro_wat",
+      "name": "Doro Wat",
+      "aliases": [
+        "Ethiopian Chicken Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "chicken",
+        "berbere",
+        "onion",
+        "egg",
+        "niter kibbeh"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 36,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "doro wat",
+        "chicken stew",
+        "berbere chicken",
+        "hard boiled egg stew"
+      ],
+      "notes": "National dish; berbere and butter content vary."
+    },
+    {
+      "id": "et_tibs",
+      "name": "Tibs",
+      "aliases": [
+        "Ethiopian Sautéed Meat"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "beef or lamb",
+        "onion",
+        "pepper",
+        "niter kibbeh",
+        " rosemary optional"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tibs",
+        "sautéed meat",
+        "ethiopian stir fry"
+      ],
+      "notes": "Quick sauté; butter and meat cut affect fat."
+    },
+    {
+      "id": "et_shiro",
+      "name": "Shiro",
+      "aliases": [
+        "Shiro Wat",
+        "Ground Chickpea Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "ground chickpea or bean flour",
+        "berbere",
+        "onion",
+        "oil"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "shiro",
+        "yellow stew",
+        "chickpea flour wat"
+      ],
+      "notes": "Popular fasting dish; oil amount varies."
+    },
+    {
+      "id": "et_kitfo",
+      "name": "Kitfo",
+      "aliases": [
+        "Ethiopian Steak Tartare"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "minced raw beef",
+        "niter kibbeh",
+        "mitmita",
+        "kocho optional"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 4,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "kitfo",
+        "raw minced beef",
+        "spiced tartare"
+      ],
+      "notes": "Specialty dish; butter quantity varies greatly."
+    },
+    {
+      "id": "et_misir_wat",
+      "name": "Misir Wat",
+      "aliases": [
+        "Red Lentil Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "red lentils",
+        "berbere",
+        "onion",
+        "niter kibbeh"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "misir wat",
+        "red lentil stew",
+        "lentil wat"
+      ],
+      "notes": "Fasting staple; served on injera."
+    },
+    {
+      "id": "et_gomen",
+      "name": "Gomen",
+      "aliases": [
+        "Collard Greens Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "collard greens",
+        "onion",
+        "garlic",
+        "niter kibbeh"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 220,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 14,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "gomen",
+        "green vegetable wat",
+        "collard stew"
+      ],
+      "notes": "Vegetarian side; butter content varies."
+    },
+    {
+      "id": "et_firfir",
+      "name": "Firfir",
+      "aliases": [
+        "Shredded Injera with Wat"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "injera",
+        "berbere sauce",
+        "niter kibbeh",
+        "onion"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "firfir",
+        "shredded injera",
+        "spicy injera dish"
+      ],
+      "notes": "Uses leftover injera; sauce richness varies."
+    },
+    {
+      "id": "et_genfo",
+      "name": "Genfo",
+      "aliases": [
+        "Ethiopian Porridge"
+      ],
+      "category": "porridge",
+      "commonIngredients": [
+        "barley or wheat flour",
+        "niter kibbeh",
+        "berbere in center"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "genfo",
+        "porridge mound",
+        "breakfast porridge"
+      ],
+      "notes": "Breakfast dish; butter well in center adds fat."
+    },
+    {
+      "id": "et_beyaynetu",
+      "name": "Beyaynetu",
+      "aliases": [
+        "Combination Platter"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "injera",
+        "assorted wats",
+        "vegetables",
+        "salad"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 580,
+      "estimatedProteinGrams": 22,
+      "estimatedCarbsGrams": 72,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "beyaynetu",
+        "combination platter",
+        "fasting combo",
+        "mixed wats"
+      ],
+      "notes": "Variety platter; components vary by restaurant."
+    },
+    {
+      "id": "et_atkilt",
+      "name": "Atkilt",
+      "aliases": [
+        "Cabbage Carrot Potato Stir Fry"
+      ],
+      "category": "vegetable dish",
+      "commonIngredients": [
+        "cabbage",
+        "carrot",
+        "potato",
+        "turmeric",
+        "oil"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 260,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "atkilt",
+        "turmeric vegetables",
+        "cabbage stir fry"
+      ],
+      "notes": "Mild vegan side; oil for sauté varies."
+    },
+    {
+      "id": "et_dulet",
+      "name": "Dulet",
+      "aliases": [
+        "Minced Tripe and Liver"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "minced tripe",
+        "liver",
+        "meat",
+        "berbere",
+        "niter kibbeh"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 30,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "dulet",
+        "organ meat mix",
+        "spicy minced offal"
+      ],
+      "notes": "Strong flavor offal dish; fat content high."
+    },
+    {
+      "id": "et_ayib",
+      "name": "Ayib",
+      "aliases": [
+        "Ethiopian Cottage Cheese"
+      ],
+      "category": "dairy",
+      "commonIngredients": [
+        "fresh cheese",
+        "herbs optional"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 120,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 4,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "ayib",
+        "fresh cheese",
+        "white cheese side"
+      ],
+      "notes": "Mild cheese side; balances spicy wats."
+    },
+    {
+      "id": "et_tej",
+      "name": "Tej",
+      "aliases": [
+        "Ethiopian Honey Wine"
+      ],
+      "category": "beverage",
+      "commonIngredients": [
+        "honey",
+        "water",
+        "gesho leaf"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 140,
+      "estimatedProteinGrams": 0,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 0,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tej",
+        "honey wine",
+        "ethiopian wine"
+      ],
+      "notes": "Fermented honey drink; sugar content varies."
+    },
+    {
+      "id": "et_ful",
+      "name": "Ful",
+      "aliases": [
+        "Ethiopian Fava Breakfast"
+      ],
+      "category": "legume dish",
+      "commonIngredients": [
+        "fava beans",
+        "berbere",
+        "onion",
+        "oil",
+        "egg optional"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "ful",
+        "fava bean breakfast",
+        "bean stew breakfast"
+      ],
+      "notes": "Breakfast staple; egg topping adds protein."
+    },
+    {
+      "id": "et_chechebsa",
+      "name": "Chechebsa",
+      "aliases": [
+        "Torn Flatbread with Spices"
+      ],
+      "category": "breakfast",
+      "commonIngredients": [
+        "kinche flatbread",
+        "niter kibbeh",
+        "berbere"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "chechebsa",
+        "shredded bread breakfast",
+        "spiced flatbread"
+      ],
+      "notes": "Comfort breakfast; butter-rich."
+    },
+    {
+      "id": "et_kinche",
+      "name": "Kinche",
+      "aliases": [
+        "Cracked Wheat Porridge"
+      ],
+      "category": "porridge",
+      "commonIngredients": [
+        "cracked wheat",
+        "niter kibbeh",
+        "onion"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "kinche",
+        "wheat porridge",
+        "ethiopian bulgur"
+      ],
+      "notes": "Simple porridge; butter portion varies."
+    },
+    {
+      "id": "et_sambusa",
+      "name": "Sambusa",
+      "aliases": [
+        "Ethiopian Samosa"
+      ],
+      "category": "fried snack",
+      "commonIngredients": [
+        "pastry",
+        "lentils or meat",
+        "onion",
+        "spices",
+        "oil"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 260,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "sambusa",
+        "ethiopian samosa",
+        "fried triangle"
+      ],
+      "notes": "Similar to Somali sambusa; filling varies."
+    },
+    {
+      "id": "et_alicha",
+      "name": "Alicha",
+      "aliases": [
+        "Mild Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "meat or vegetables",
+        "turmeric",
+        "onion",
+        "garlic",
+        "oil"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 24,
+      "estimatedCarbsGrams": 16,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "alicha",
+        "mild yellow stew",
+        "turmeric wat"
+      ],
+      "notes": "Mild alternative to berbere wats."
+    },
+    {
+      "id": "et_key_wat",
+      "name": "Key Wat",
+      "aliases": [
+        "Spicy Beef Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "beef",
+        "berbere",
+        "onion",
+        "niter kibbeh"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 460,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 12,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "key wat",
+        "spicy beef stew",
+        "red beef wat"
+      ],
+      "notes": "Classic spicy beef; butter and meat ratio vary."
+    },
+    {
+      "id": "et_quanta",
+      "name": "Quanta",
+      "aliases": [
+        "Dried Beef Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "dried beef",
+        "berbere",
+        "onion",
+        "niter kibbeh"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 38,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "quanta",
+        "dried beef wat",
+        "jerky stew"
+      ],
+      "notes": "Dried meat rehydrated in stew; very savory."
+    },
+    {
+      "id": "et_zilzil_tibs",
+      "name": "Zilzil Tibs",
+      "aliases": [
+        "Strip Sautéed Beef"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "beef strips",
+        "onion",
+        "pepper",
+        "niter kibbeh"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 440,
+      "estimatedProteinGrams": 36,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "zilzil tibs",
+        "beef strips",
+        "sautéed strips"
+      ],
+      "notes": "Strip-cut beef tibs; richer than standard tibs."
+    },
+    {
+      "id": "et_fitfit",
+      "name": "Fitfit",
+      "aliases": [
+        "Injera with Meat Sauce"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "injera",
+        "key wat sauce",
+        "niter kibbeh"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "fitfit",
+        "injera with wat",
+        "soft injera dish"
+      ],
+      "notes": "Softened injera in sauce; similar to firfir."
+    },
+    {
+      "id": "et_kocho",
+      "name": "Kocho",
+      "aliases": [
+        "Fermented Enset Bread"
+      ],
+      "category": "flatbread",
+      "commonIngredients": [
+        "enset flour",
+        "fermentation"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 240,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "kocho",
+        "enset bread",
+        "sidama bread"
+      ],
+      "notes": "Regional staple; often with kitfo."
+    },
+    {
+      "id": "et_gored_gored",
+      "name": "Gored Gored",
+      "aliases": [
+        "Cubed Raw Beef"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "cubed raw beef",
+        "mitmita",
+        "niter kibbeh"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 2,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "gored gored",
+        "raw beef cubes",
+        "spiced raw meat"
+      ],
+      "notes": "Raw beef cubes; butter and spice amount vary."
+    },
+    {
+      "id": "et_defo_dabo",
+      "name": "Defo Dabo",
+      "aliases": [
+        "Ethiopian Holiday Bread"
+      ],
+      "category": "bread",
+      "commonIngredients": [
+        "flour",
+        "yeast",
+        "honey",
+        "spices"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 260,
+      "estimatedProteinGrams": 7,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 4,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "defo dabo",
+        "round holiday bread",
+        "ethiopian bread loaf"
+      ],
+      "notes": "Festive bread; slice estimate."
+    },
+    {
+      "id": "et_yetakelt_wot",
+      "name": "Yetakelt Wot",
+      "aliases": [
+        "Mixed Vegetable Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "potato",
+        "carrot",
+        "green beans",
+        "onion",
+        "turmeric"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "yetakelt wot",
+        "mixed vegetable wat",
+        "vegan stew"
+      ],
+      "notes": "Fasting vegetable combination."
+    },
+    {
+      "id": "et_alicha_tibs",
+      "name": "Alicha Tibs",
+      "aliases": [
+        "Mild Sautéed Meat"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "meat",
+        "onion",
+        "turmeric",
+        "niter kibbeh"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 400,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "alicha tibs",
+        "mild tibs",
+        "yellow tibs"
+      ],
+      "notes": "Mild version without berbere heat."
+    },
+    {
+      "id": "et_besobela_tea",
+      "name": "Ethiopian Spiced Tea",
+      "aliases": [
+        "Spiced Black Tea"
+      ],
+      "category": "beverage",
+      "commonIngredients": [
+        "black tea",
+        "cardamom",
+        "cinnamon",
+        "sugar"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 80,
+      "estimatedProteinGrams": 0,
+      "estimatedCarbsGrams": 18,
+      "estimatedFatGrams": 0,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "ethiopian tea",
+        "spiced tea",
+        "tenadam tea"
+      ],
+      "notes": "Sweet tea service; sugar amount predictable when ordered sweet."
+    },
+    {
+      "id": "et_dabo_kolo",
+      "name": "Dabo Kolo",
+      "aliases": [
+        "Ethiopian Crunchy Snack"
+      ],
+      "category": "snack",
+      "commonIngredients": [
+        "flour",
+        "oil",
+        "berbere or sugar",
+        "water"
+      ],
+      "defaultServingGrams": 80,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 5,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "dabo kolo",
+        "crunchy wheat bites",
+        "ethiopian snack mix"
+      ],
+      "notes": "Small crunchy snack; berbere or sweet versions vary slightly."
+    }
+  ]
+}

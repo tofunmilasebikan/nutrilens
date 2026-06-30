@@ -1,0 +1,782 @@
+{
+  "country": "Japan",
+  "isoCode": "JP",
+  "cuisineRegion": "East Asia",
+  "dishes": [
+    {
+      "id": "jp_sushi",
+      "name": "Sushi",
+      "aliases": [
+        "Nigiri Sushi",
+        "Sushi Platter"
+      ],
+      "category": "seafood",
+      "commonIngredients": [
+        "vinegared rice",
+        "raw fish",
+        "seaweed",
+        "wasabi"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 22,
+      "estimatedCarbsGrams": 52,
+      "estimatedFatGrams": 6,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "sushi",
+        "nigiri",
+        "rice and fish",
+        "sushi plate"
+      ],
+      "notes": "8-piece estimate; fatty fish increases calories."
+    },
+    {
+      "id": "jp_ramen",
+      "name": "Ramen",
+      "aliases": [
+        "Japanese Ramen"
+      ],
+      "category": "noodle soup",
+      "commonIngredients": [
+        "wheat noodles",
+        "pork or chicken broth",
+        "chashu",
+        "egg",
+        "nori"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 580,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 68,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "ramen",
+        "noodle soup bowl",
+        "tonkotsu ramen"
+      ],
+      "notes": "Broth fat and toppings vary widely by style."
+    },
+    {
+      "id": "jp_tempura",
+      "name": "Tempura",
+      "aliases": [
+        "Japanese Tempura"
+      ],
+      "category": "fried dish",
+      "commonIngredients": [
+        "shrimp and vegetables",
+        "tempura batter",
+        "oil"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tempura",
+        "fried battered seafood",
+        "crispy tempura"
+      ],
+      "notes": "5-piece mix estimate; oil absorption varies."
+    },
+    {
+      "id": "jp_onigiri",
+      "name": "Onigiri",
+      "aliases": [
+        "Rice Ball"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "nori",
+        "salmon or ume filling"
+      ],
+      "defaultServingGrams": 120,
+      "estimatedCalories": 180,
+      "estimatedProteinGrams": 5,
+      "estimatedCarbsGrams": 36,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "onigiri",
+        "rice ball",
+        "triangular rice"
+      ],
+      "notes": "Convenience staple; filling changes macros slightly."
+    },
+    {
+      "id": "jp_tonkatsu",
+      "name": "Tonkatsu",
+      "aliases": [
+        "Breaded Pork Cutlet"
+      ],
+      "category": "fried dish",
+      "commonIngredients": [
+        "pork cutlet",
+        "panko",
+        "oil",
+        "cabbage"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tonkatsu",
+        "breaded pork",
+        "pork cutlet plate"
+      ],
+      "notes": "Cutlet thickness and frying oil affect calories."
+    },
+    {
+      "id": "jp_udon",
+      "name": "Udon",
+      "aliases": [
+        "Udon Noodle Soup"
+      ],
+      "category": "noodle soup",
+      "commonIngredients": [
+        "thick wheat noodles",
+        "dashi broth",
+        "green onion",
+        "tempura optional"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 68,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "udon",
+        "thick noodles",
+        "udon soup bowl"
+      ],
+      "notes": "Broth-based; tempura topping adds fat."
+    },
+    {
+      "id": "jp_sashimi",
+      "name": "Sashimi",
+      "aliases": [
+        "Raw Fish Slices"
+      ],
+      "category": "seafood",
+      "commonIngredients": [
+        "raw fish",
+        "daikon",
+        "wasabi",
+        "soy sauce"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 180,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 2,
+      "estimatedFatGrams": 6,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "sashimi",
+        "raw fish slices",
+        "sashimi plate"
+      ],
+      "notes": "No rice; mostly protein; soy sauce negligible."
+    },
+    {
+      "id": "jp_miso_soup",
+      "name": "Miso Soup",
+      "aliases": [
+        "Japanese Miso Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "miso paste",
+        "dashi",
+        "tofu",
+        "wakame"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 60,
+      "estimatedProteinGrams": 5,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "miso soup",
+        "tofu seaweed soup",
+        "small soup bowl"
+      ],
+      "notes": "Small bowl; relatively predictable."
+    },
+    {
+      "id": "jp_gyoza",
+      "name": "Gyoza",
+      "aliases": [
+        "Japanese Pan-Fried Dumplings"
+      ],
+      "category": "dumpling",
+      "commonIngredients": [
+        "pork and cabbage filling",
+        "wrappers",
+        "oil"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "gyoza",
+        "pan fried dumplings",
+        "crescent dumplings"
+      ],
+      "notes": "6-piece estimate; pan-fry oil varies."
+    },
+    {
+      "id": "jp_yakitori",
+      "name": "Yakitori",
+      "aliases": [
+        "Grilled Chicken Skewers"
+      ],
+      "category": "grilled meat",
+      "commonIngredients": [
+        "chicken",
+        "tare sauce",
+        "scallion"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 8,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "yakitori",
+        "chicken skewers",
+        "grilled skewers"
+      ],
+      "notes": "3-4 skewer estimate; tare glaze adds sugar."
+    },
+    {
+      "id": "jp_okonomiyaki",
+      "name": "Okonomiyaki",
+      "aliases": [
+        "Savory Cabbage Pancake"
+      ],
+      "category": "savory pancake",
+      "commonIngredients": [
+        "cabbage",
+        "flour",
+        "egg",
+        "pork",
+        "okonomiyaki sauce",
+        "mayo"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "okonomiyaki",
+        "cabbage pancake",
+        "osaka pancake"
+      ],
+      "notes": "Hiroshima vs Osaka styles differ in layers."
+    },
+    {
+      "id": "jp_takoyaki",
+      "name": "Takoyaki",
+      "aliases": [
+        "Octopus Balls"
+      ],
+      "category": "street food",
+      "commonIngredients": [
+        "batter",
+        "octopus",
+        "green onion",
+        "sauce",
+        "bonito"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 36,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "takoyaki",
+        "octopus balls",
+        "round street snack"
+      ],
+      "notes": "6-piece estimate; sauce and mayo add calories."
+    },
+    {
+      "id": "jp_teriyaki_chicken",
+      "name": "Teriyaki Chicken",
+      "aliases": [
+        "Chicken Teriyaki"
+      ],
+      "category": "main dish",
+      "commonIngredients": [
+        "chicken thigh",
+        "teriyaki sauce",
+        "rice optional"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 24,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "teriyaki chicken",
+        "glazed chicken",
+        "sweet soy chicken"
+      ],
+      "notes": "Glaze sugar adds carbs; rice served separately."
+    },
+    {
+      "id": "jp_katsu_curry",
+      "name": "Katsu Curry",
+      "aliases": [
+        "Curry with Cutlet"
+      ],
+      "category": "combo meal",
+      "commonIngredients": [
+        "japanese curry",
+        "rice",
+        "tonkatsu cutlet"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 720,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 82,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "katsu curry",
+        "curry cutlet rice",
+        "curry rice pork"
+      ],
+      "notes": "Popular comfort meal; curry roux is rich."
+    },
+    {
+      "id": "jp_donburi",
+      "name": "Donburi",
+      "aliases": [
+        "Rice Bowl"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "topping meat or egg",
+        "sauce"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 560,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 72,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "donburi",
+        "rice bowl",
+        "topping over rice"
+      ],
+      "notes": "Generic bowl; topping type varies widely."
+    },
+    {
+      "id": "jp_shabu_shabu",
+      "name": "Shabu Shabu",
+      "aliases": [
+        "Hot Pot Thin Slices"
+      ],
+      "category": "hot pot",
+      "commonIngredients": [
+        "thin beef or pork",
+        "vegetables",
+        "broth",
+        " dipping sauces"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 12,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "shabu shabu",
+        "hot pot",
+        "swish beef"
+      ],
+      "notes": "DIY cooking; meat and sauce amounts vary."
+    },
+    {
+      "id": "jp_sukiyaki",
+      "name": "Sukiyaki",
+      "aliases": [
+        "Sweet Soy Hot Pot"
+      ],
+      "category": "hot pot",
+      "commonIngredients": [
+        "beef",
+        "tofu",
+        "vegetables",
+        "warishita sauce",
+        "egg dip"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "sukiyaki",
+        "sweet hot pot",
+        "beef hot pot"
+      ],
+      "notes": "Shared pot; egg dip and sauce add calories."
+    },
+    {
+      "id": "jp_edamame",
+      "name": "Edamame",
+      "aliases": [
+        "Steamed Soybeans"
+      ],
+      "category": "snack",
+      "commonIngredients": [
+        "soybeans",
+        "salt"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 180,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 12,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "edamame",
+        "green soybeans",
+        "steamed pods"
+      ],
+      "notes": "Simple snack; salt only seasoning."
+    },
+    {
+      "id": "jp_mochi",
+      "name": "Mochi",
+      "aliases": [
+        "Japanese Rice Cake"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "glutinous rice",
+        "sugar filling optional"
+      ],
+      "defaultServingGrams": 60,
+      "estimatedCalories": 180,
+      "estimatedProteinGrams": 3,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 2,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "mochi",
+        "rice cake",
+        "soft chewy sweet"
+      ],
+      "notes": "Two small pieces; ice cream filling adds fat."
+    },
+    {
+      "id": "jp_matcha_dessert",
+      "name": "Matcha Dessert",
+      "aliases": [
+        "Matcha Parfait or Cake"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "matcha",
+        "cream",
+        "sweet red bean",
+        "mochi"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "matcha dessert",
+        "green tea sweet",
+        "matcha parfait"
+      ],
+      "notes": "Café dessert; cream content varies."
+    },
+    {
+      "id": "jp_chawanmushi",
+      "name": "Chawanmushi",
+      "aliases": [
+        "Savory Egg Custard"
+      ],
+      "category": "steamed dish",
+      "commonIngredients": [
+        "egg",
+        "dashi",
+        "chicken",
+        "mushroom",
+        "ginkgo"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 180,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "chawanmushi",
+        "egg custard cup",
+        "steamed egg"
+      ],
+      "notes": "Steamed custard; relatively standard portion."
+    },
+    {
+      "id": "jp_karaage",
+      "name": "Karaage",
+      "aliases": [
+        "Japanese Fried Chicken"
+      ],
+      "category": "fried dish",
+      "commonIngredients": [
+        "chicken thigh",
+        "soy ginger marinade",
+        "potato starch",
+        "oil"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 12,
+      "estimatedFatGrams": 24,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "karaage",
+        "fried chicken bites",
+        "japanese fried chicken"
+      ],
+      "notes": "Bite-size fried chicken; oil varies."
+    },
+    {
+      "id": "jp_omurice",
+      "name": "Omurice",
+      "aliases": [
+        "Omelette Rice"
+      ],
+      "category": "main dish",
+      "commonIngredients": [
+        "rice",
+        "ketchup chicken rice",
+        "egg omelette"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 20,
+      "estimatedCarbsGrams": 58,
+      "estimatedFatGrams": 20,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "omurice",
+        "omelette over rice",
+        "ketchup rice egg"
+      ],
+      "notes": "Comfort food; ketchup rice adds sugar."
+    },
+    {
+      "id": "jp_soba",
+      "name": "Soba",
+      "aliases": [
+        "Buckwheat Noodles"
+      ],
+      "category": "noodle dish",
+      "commonIngredients": [
+        "buckwheat noodles",
+        "dashi broth",
+        "green onion"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 62,
+      "estimatedFatGrams": 4,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "soba",
+        "buckwheat noodles",
+        "cold or hot soba"
+      ],
+      "notes": "Cold zaru soba vs hot broth changes slightly."
+    },
+    {
+      "id": "jp_tamago_sushi",
+      "name": "Tamago Sushi",
+      "aliases": [
+        "Sweet Egg Sushi"
+      ],
+      "category": "sushi",
+      "commonIngredients": [
+        "sweet egg omelette",
+        "vinegared rice",
+        "nori"
+      ],
+      "defaultServingGrams": 80,
+      "estimatedCalories": 160,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 3,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "tamago sushi",
+        "egg nigiri",
+        "sweet egg rice"
+      ],
+      "notes": "Predictable sushi piece; sugar in egg."
+    },
+    {
+      "id": "jp_nikujaga",
+      "name": "Nikujaga",
+      "aliases": [
+        "Meat and Potato Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "beef",
+        "potato",
+        "onion",
+        "soy sauce",
+        "sugar"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 22,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "nikujaga",
+        "meat potato stew",
+        "home style stew"
+      ],
+      "notes": "Home cooking classic; sugar in sauce moderate."
+    },
+    {
+      "id": "jp_oyakodon",
+      "name": "Oyakodon",
+      "aliases": [
+        "Chicken and Egg Bowl"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "rice",
+        "chicken",
+        "egg",
+        "onion",
+        "dashi sauce"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 560,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 68,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "oyakodon",
+        "parent child bowl",
+        "chicken egg rice"
+      ],
+      "notes": "Classic donburi; sauce adds sugar and sodium."
+    },
+    {
+      "id": "jp_unagi_don",
+      "name": "Unagi Don",
+      "aliases": [
+        "Grilled Eel Bowl"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "grilled eel",
+        "rice",
+        "unagi sauce"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 620,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 72,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "unagi don",
+        "eel rice bowl",
+        "grilled eel"
+      ],
+      "notes": "Rich eel; sweet sauce adds calories."
+    },
+    {
+      "id": "jp_japanese_curry",
+      "name": "Japanese Curry Rice",
+      "aliases": [
+        "Kare Raisu"
+      ],
+      "category": "rice dish",
+      "commonIngredients": [
+        "japanese curry roux",
+        "rice",
+        "potato",
+        "carrot",
+        "meat optional"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 560,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 78,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "curry rice",
+        "japanese curry",
+        "kare raisu"
+      ],
+      "notes": "Thick roux-based curry; portion predictable at chains."
+    },
+    {
+      "id": "jp_taiyaki",
+      "name": "Taiyaki",
+      "aliases": [
+        "Fish-Shaped Pastry"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "flour batter",
+        "sweet red bean or custard",
+        "oil"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 5,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "taiyaki",
+        "fish shaped snack",
+        "red bean pastry"
+      ],
+      "notes": "One pastry; filling type changes macros slightly."
+    }
+  ]
+}

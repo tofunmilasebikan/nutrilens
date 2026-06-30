@@ -1,0 +1,812 @@
+{
+  "country": "Mexico",
+  "isoCode": "MX",
+  "cuisineRegion": "Latin America",
+  "dishes": [
+    {
+      "id": "mx_tacos_al_pastor",
+      "name": "Tacos al Pastor",
+      "aliases": [
+        "Al Pastor Tacos"
+      ],
+      "category": "taco",
+      "commonIngredients": [
+        "corn tortilla",
+        "marinated pork",
+        "pineapple",
+        "onion",
+        "cilantro"
+      ],
+      "defaultServingGrams": 180,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 22,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tacos al pastor",
+        "red pork tacos",
+        "vertical spit tacos"
+      ],
+      "notes": "Street portions often 3 tacos; estimate for 2-3 small tacos."
+    },
+    {
+      "id": "mx_mole",
+      "name": "Mole",
+      "aliases": [
+        "Mole Poblano",
+        "Mole Negro"
+      ],
+      "category": "sauce dish",
+      "commonIngredients": [
+        "chili",
+        "chocolate",
+        "spices",
+        "chicken",
+        "sesame"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 30,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "mole",
+        "dark sauce chicken",
+        "poblano mole"
+      ],
+      "notes": "Complex sauce; ingredients and portion vary greatly."
+    },
+    {
+      "id": "mx_pozole",
+      "name": "Pozole",
+      "aliases": [
+        "Red Pozole",
+        "Hominy Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "hominy",
+        "pork or chicken",
+        "chili broth",
+        "radish",
+        "oregano"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "pozole",
+        "hominy soup",
+        "red soup bowl"
+      ],
+      "notes": "Holiday soup; pork vs chicken changes fat."
+    },
+    {
+      "id": "mx_chilaquiles",
+      "name": "Chilaquiles",
+      "aliases": [
+        "Red or Green Chilaquiles"
+      ],
+      "category": "breakfast",
+      "commonIngredients": [
+        "fried tortilla chips",
+        "salsa",
+        "cheese",
+        "cream",
+        "egg optional"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "chilaquiles",
+        "salsa tortilla chips",
+        "breakfast chips"
+      ],
+      "notes": "Salsa type and toppings vary; often breakfast plate."
+    },
+    {
+      "id": "mx_tamales",
+      "name": "Tamales",
+      "aliases": [
+        "Mexican Tamales"
+      ],
+      "category": "steamed dish",
+      "commonIngredients": [
+        "masa",
+        "lard or oil",
+        "meat or chili filling",
+        "corn husk"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tamales",
+        "steamed masa packets",
+        "corn husk wrap"
+      ],
+      "notes": "One large tamal estimate; filling changes macros."
+    },
+    {
+      "id": "mx_enchiladas",
+      "name": "Enchiladas",
+      "aliases": [
+        "Enchiladas Rojas"
+      ],
+      "category": "main dish",
+      "commonIngredients": [
+        "corn tortilla",
+        "chicken or cheese",
+        "red chili sauce",
+        "cheese",
+        "cream"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "enchiladas",
+        "rolled tortillas",
+        "sauced rolls"
+      ],
+      "notes": "Cheese and cream toppings increase fat."
+    },
+    {
+      "id": "mx_quesadilla",
+      "name": "Quesadilla",
+      "aliases": [
+        "Cheese Quesadilla"
+      ],
+      "category": "main dish",
+      "commonIngredients": [
+        "flour or corn tortilla",
+        "cheese",
+        "optional meat"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "quesadilla",
+        "folded tortilla cheese",
+        "griddled tortilla"
+      ],
+      "notes": "Simple item; meat additions raise protein."
+    },
+    {
+      "id": "mx_guacamole_chips",
+      "name": "Guacamole with Chips",
+      "aliases": [
+        "Guacamole and Totopos"
+      ],
+      "category": "appetizer",
+      "commonIngredients": [
+        "avocado",
+        "lime",
+        "onion",
+        "tomato",
+        "tortilla chips"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "guacamole",
+        "avocado dip",
+        "chips and guac"
+      ],
+      "notes": "Chip portion drives calories; avocado adds healthy fat."
+    },
+    {
+      "id": "mx_elote",
+      "name": "Elote",
+      "aliases": [
+        "Mexican Street Corn"
+      ],
+      "category": "street food",
+      "commonIngredients": [
+        "corn on cob",
+        "mayo",
+        "cotija cheese",
+        "chili powder",
+        "lime"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 14,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "elote",
+        "street corn",
+        "grilled corn cup"
+      ],
+      "notes": "Street corn; mayo and cheese vary by vendor."
+    },
+    {
+      "id": "mx_carnitas",
+      "name": "Carnitas",
+      "aliases": [
+        "Braised Pork"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "pork shoulder",
+        "orange",
+        "lard",
+        "spices"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 2,
+      "estimatedFatGrams": 32,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "carnitas",
+        "crispy pork",
+        "braised pork"
+      ],
+      "notes": "Rich pork; crisped edges add fat."
+    },
+    {
+      "id": "mx_churros",
+      "name": "Churros",
+      "aliases": [
+        "Mexican Churros"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "flour dough",
+        "sugar",
+        "cinnamon",
+        "oil"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 340,
+      "estimatedProteinGrams": 4,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "churros",
+        "fried dough sticks",
+        "cinnamon sugar"
+      ],
+      "notes": "Two churros estimate; chocolate dip adds calories."
+    },
+    {
+      "id": "mx_tostadas",
+      "name": "Tostadas",
+      "aliases": [
+        "Crispy Tostadas"
+      ],
+      "category": "main dish",
+      "commonIngredients": [
+        "fried tortilla",
+        "beans",
+        "meat",
+        "lettuce",
+        "cheese",
+        "salsa"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 360,
+      "estimatedProteinGrams": 16,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tostadas",
+        "flat crispy tacos",
+        "tostada plate"
+      ],
+      "notes": "Toppings vary; seafood versions differ."
+    },
+    {
+      "id": "mx_sopes",
+      "name": "Sopes",
+      "aliases": [
+        "Thick Corn Sopes"
+      ],
+      "category": "main dish",
+      "commonIngredients": [
+        "masa base",
+        "beans",
+        "meat",
+        "lettuce",
+        "cream",
+        "salsa"
+      ],
+      "defaultServingGrams": 180,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 14,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "sopes",
+        "thick masa boats",
+        "pinched edge masa"
+      ],
+      "notes": "Two sopes estimate; topping choices vary."
+    },
+    {
+      "id": "mx_birria",
+      "name": "Birria",
+      "aliases": [
+        "Birria Tacos",
+        "Goat Stew"
+      ],
+      "category": "stew",
+      "commonIngredients": [
+        "goat or beef",
+        "dried chili",
+        "spices",
+        "tortilla optional"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 480,
+      "estimatedProteinGrams": 36,
+      "estimatedCarbsGrams": 12,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "birria",
+        "red consomme stew",
+        "birria tacos"
+      ],
+      "notes": "Consomme dipping style adds tortilla calories."
+    },
+    {
+      "id": "mx_cochinita_pibil",
+      "name": "Cochinita Pibil",
+      "aliases": [
+        "Yucatan Slow Pork"
+      ],
+      "category": "meat dish",
+      "commonIngredients": [
+        "pork",
+        "achiote",
+        "orange",
+        "banana leaf"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 400,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 6,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "cochinita pibil",
+        "orange achiote pork",
+        "yucatan pork"
+      ],
+      "notes": "Slow-roasted pork; often in tacos."
+    },
+    {
+      "id": "mx_aguachile",
+      "name": "Aguachile",
+      "aliases": [
+        "Spicy Shrimp Aguachile"
+      ],
+      "category": "seafood",
+      "commonIngredients": [
+        "shrimp",
+        "lime",
+        "serrano chili",
+        "cucumber",
+        "onion"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 220,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 10,
+      "estimatedFatGrams": 6,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "aguachile",
+        "green shrimp dish",
+        "spicy raw shrimp"
+      ],
+      "notes": "Raw shrimp dish; lime marinade, minimal oil."
+    },
+    {
+      "id": "mx_ceviche",
+      "name": "Ceviche",
+      "aliases": [
+        "Mexican Ceviche"
+      ],
+      "category": "seafood",
+      "commonIngredients": [
+        "fish or shrimp",
+        "lime",
+        "tomato",
+        "onion",
+        "cilantro",
+        "avocado"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 240,
+      "estimatedProteinGrams": 26,
+      "estimatedCarbsGrams": 12,
+      "estimatedFatGrams": 8,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "ceviche",
+        "lime cured seafood",
+        "coastal ceviche"
+      ],
+      "notes": "Coastal dish; avocado and tostada sides add calories."
+    },
+    {
+      "id": "mx_flan",
+      "name": "Flan",
+      "aliases": [
+        "Mexican Caramel Flan"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "egg",
+        "milk",
+        "sugar",
+        "vanilla"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 10,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "flan",
+        "caramel custard",
+        "mexican dessert"
+      ],
+      "notes": "Standard slice; caramel sugar dense."
+    },
+    {
+      "id": "mx_tlacoyos",
+      "name": "Tlacoyos",
+      "aliases": [
+        "Stuffed Masa Ovals"
+      ],
+      "category": "street food",
+      "commonIngredients": [
+        "blue corn masa",
+        "beans",
+        "cheese",
+        "nopales",
+        "salsa"
+      ],
+      "defaultServingGrams": 150,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 10,
+      "estimatedCarbsGrams": 42,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "tlacoyos",
+        "oval masa cakes",
+        "stuffed tlacoyo"
+      ],
+      "notes": "Street snack; filling varies."
+    },
+    {
+      "id": "mx_menudo",
+      "name": "Menudo",
+      "aliases": [
+        "Tripe Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "beef tripe",
+        "hominy",
+        "red chili broth",
+        "lime",
+        "oregano"
+      ],
+      "defaultServingGrams": 450,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 16,
+      "calorieConfidence": "low",
+      "recognitionKeywords": [
+        "menudo",
+        "tripe soup",
+        "weekend soup"
+      ],
+      "notes": "Hangover soup; tripe portion and fat vary."
+    },
+    {
+      "id": "mx_huevos_rancheros",
+      "name": "Huevos Rancheros",
+      "aliases": [
+        "Ranch Eggs"
+      ],
+      "category": "breakfast",
+      "commonIngredients": [
+        "fried eggs",
+        "salsa",
+        "tortilla",
+        "beans optional"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 420,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "huevos rancheros",
+        "eggs on tortilla",
+        "ranch breakfast"
+      ],
+      "notes": "Classic breakfast; beans and cheese optional."
+    },
+    {
+      "id": "mx_fajitas",
+      "name": "Fajitas",
+      "aliases": [
+        "Sizzling Fajitas"
+      ],
+      "category": "main dish",
+      "commonIngredients": [
+        "grilled meat",
+        "peppers",
+        "onion",
+        "tortilla",
+        "guacamole"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 34,
+      "estimatedCarbsGrams": 38,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "fajitas",
+        "sizzling plate",
+        "pepper meat strips"
+      ],
+      "notes": "Tex-Mex popular; tortilla count varies."
+    },
+    {
+      "id": "mx_torta",
+      "name": "Torta",
+      "aliases": [
+        "Mexican Sandwich"
+      ],
+      "category": "sandwich",
+      "commonIngredients": [
+        "bolillo bread",
+        "meat",
+        "beans",
+        "avocado",
+        "pickled jalapeño"
+      ],
+      "defaultServingGrams": 350,
+      "estimatedCalories": 580,
+      "estimatedProteinGrams": 28,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 28,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "torta",
+        "mexican sandwich",
+        "bolillo sandwich"
+      ],
+      "notes": "Large street sandwich; fillings vary widely."
+    },
+    {
+      "id": "mx_gorditas",
+      "name": "Gorditas",
+      "aliases": [
+        "Stuffed Gorditas"
+      ],
+      "category": "street food",
+      "commonIngredients": [
+        "masa pocket",
+        "chicharrón or beans",
+        "salsa",
+        "lettuce"
+      ],
+      "defaultServingGrams": 180,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 12,
+      "estimatedCarbsGrams": 40,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "gorditas",
+        "thick stuffed masa",
+        "puffed masa"
+      ],
+      "notes": "Fried or griddled masa; filling changes fat."
+    },
+    {
+      "id": "mx_pambazo",
+      "name": "Pambazo",
+      "aliases": [
+        "Salsa-Dipped Sandwich"
+      ],
+      "category": "sandwich",
+      "commonIngredients": [
+        "potato bread",
+        "chorizo potato filling",
+        "lettuce",
+        "cream"
+      ],
+      "defaultServingGrams": 300,
+      "estimatedCalories": 520,
+      "estimatedProteinGrams": 18,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 26,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "pambazo",
+        "red bread sandwich",
+        "dipped sandwich"
+      ],
+      "notes": "Bread soaked in guajillo sauce; rich and filling."
+    },
+    {
+      "id": "mx_caldo_de_res",
+      "name": "Caldo de Res",
+      "aliases": [
+        "Beef Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "beef",
+        "corn",
+        "potato",
+        "cabbage",
+        "broth",
+        " cilantro"
+      ],
+      "defaultServingGrams": 500,
+      "estimatedCalories": 380,
+      "estimatedProteinGrams": 32,
+      "estimatedCarbsGrams": 24,
+      "estimatedFatGrams": 18,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "caldo de res",
+        "beef vegetable soup",
+        "mexican beef broth"
+      ],
+      "notes": "Hearty soup; vegetable mix varies."
+    },
+    {
+      "id": "mx_sopa_de_lima",
+      "name": "Sopa de Lima",
+      "aliases": [
+        "Yucatan Lime Soup"
+      ],
+      "category": "soup",
+      "commonIngredients": [
+        "chicken",
+        "lime",
+        "tortilla strips",
+        "tomato",
+        "spices"
+      ],
+      "defaultServingGrams": 400,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 24,
+      "estimatedCarbsGrams": 28,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "sopa de lima",
+        "lime chicken soup",
+        "yucatan soup"
+      ],
+      "notes": "Tortilla strips add carbs; broth-based."
+    },
+    {
+      "id": "mx_rajas_con_crema",
+      "name": "Rajas con Crema",
+      "aliases": [
+        "Poblano Strips with Cream"
+      ],
+      "category": "side dish",
+      "commonIngredients": [
+        "poblano pepper",
+        "onion",
+        "cream",
+        "cheese"
+      ],
+      "defaultServingGrams": 250,
+      "estimatedCalories": 280,
+      "estimatedProteinGrams": 8,
+      "estimatedCarbsGrams": 12,
+      "estimatedFatGrams": 22,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "rajas con crema",
+        "creamy pepper strips",
+        "poblano side"
+      ],
+      "notes": "Cream and cheese drive fat content."
+    },
+    {
+      "id": "mx_esquites",
+      "name": "Esquites",
+      "aliases": [
+        "Cup Corn Snack"
+      ],
+      "category": "street food",
+      "commonIngredients": [
+        "corn kernels",
+        "mayo",
+        "lime",
+        "chili",
+        "cotija"
+      ],
+      "defaultServingGrams": 200,
+      "estimatedCalories": 260,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 32,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "medium",
+      "recognitionKeywords": [
+        "esquites",
+        "corn in cup",
+        "elote cup"
+      ],
+      "notes": "Off-the-cob elote; mayo portion varies."
+    },
+    {
+      "id": "mx_pan_de_muerto",
+      "name": "Pan de Muerto",
+      "aliases": [
+        "Day of the Dead Bread"
+      ],
+      "category": "sweet",
+      "commonIngredients": [
+        "flour",
+        "butter",
+        "sugar",
+        "orange blossom",
+        "egg"
+      ],
+      "defaultServingGrams": 100,
+      "estimatedCalories": 320,
+      "estimatedProteinGrams": 6,
+      "estimatedCarbsGrams": 48,
+      "estimatedFatGrams": 12,
+      "calorieConfidence": "high",
+      "recognitionKeywords": [
+        "pan de muerto",
+        "skull bread",
+        "sweet bread roll"
+      ],
+      "notes": "Seasonal sweet bread; butter and sugar dense."
+    }
+  ]
+}
